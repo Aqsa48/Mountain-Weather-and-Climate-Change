@@ -1,0 +1,52 @@
+{
+  "title": "ClimateShift-75: Global Weather 1950-2025",
+  "subtitle": "Daily weather at 483 stations + climate-change indices, trends, CO2 & ENSO",
+  "id": "YOUR_KAGGLE_USERNAME/climateshift-75-global-climate-change",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "climate change",
+    "weather",
+    "earth and nature",
+    "environment",
+    "time series analysis",
+    "global"
+  ],
+  "resources": [
+    {
+      "path": "stations.csv",
+      "description": "One row per weather station: location, elevation, data coverage and headline warming trend."
+    },
+    {
+      "path": "daily_observations.csv.gz",
+      "description": "Daily max/min/mean temperature, precipitation, snowfall and snow depth per station, 1950-2025."
+    },
+    {
+      "path": "daily_observations.parquet",
+      "description": "Same as daily_observations.csv.gz in Parquet format (faster to load)."
+    },
+    {
+      "path": "monthly_station_climate.csv",
+      "description": "Monthly station means/totals with temperature anomaly vs 1961-1990."
+    },
+    {
+      "path": "annual_climate_indices.csv",
+      "description": "Yearly ETCCDI-style climate indices per station (heat, cold, rain, drought, snow extremes)."
+    },
+    {
+      "path": "station_trends.csv",
+      "description": "Theil-Sen trend per decade, Mann-Kendall significance and 1951-1980 vs 1996-2025 change per station and indicator."
+    },
+    {
+      "path": "global_context_monthly.csv",
+      "description": "Monthly global temperature anomaly (NASA GISTEMP), Mauna Loa CO2 and ENSO index."
+    },
+    {
+      "path": "global_context_annual.csv",
+      "description": "Annual global temperature anomaly, CO2, ENSO index and ENSO phase."
+    }
+  ]
+}

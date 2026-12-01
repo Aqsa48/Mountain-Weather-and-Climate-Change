@@ -1,0 +1,25 @@
+# Rebuilds the dataset each January (after NOAA finalises the previous year)
+# and pushes a new version to Kaggle. Add KAGGLE_USERNAME and KAGGLE_KEY as
+# repository secrets first.
+name: yearly-rebuild
+on:
+  schedule:
+    - cron: "0 6 20 1 *"
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt kaggle
+      - run: python pipeline/build_dataset.py --end-year $(( $(date +%Y) - 1 ))
+      - name: Publish new Kaggle version
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          cp kaggle/dataset-metadata.json output/
+          kaggle datasets version -p output -m "Yearly rebuild through $(( $(date +%Y) - 1 ))"

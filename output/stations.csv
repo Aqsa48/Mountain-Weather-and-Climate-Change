@@ -1,0 +1,484 @@
+station_id,name,country,country_code,state,latitude,longitude,elevation_m,hemisphere,latitude_zone,network_tier,wmo_id,gsn_station,first_complete_year,last_complete_year,years_complete_temp,years_complete_prcp,years_complete_snow_depth,pct_years_complete_temp,max_step_detrended_tavg_c,max_step_dtr_c,warming_c_per_decade,warming_1951_1980_to_1996_2025_c
+ASN00015590,Alice Springs Airport,Australia,AS,,-23.7951,133.889,546.0,South,subtropical,core,94326,True,1950.0,2025.0,76,76,0,100.0,0.96,1.76,0.134,0.6
+ASN00040004,Amberley Amo,Australia,AS,,-27.6297,152.7111,24.2,South,subtropical,core,94568,False,1950.0,2025.0,76,72,0,100.0,0.57,1.23,0.067,0.19
+ASN00038003,Boulia Airport,Australia,AS,,-22.9117,139.9039,161.8,South,tropical,extended,94333,False,1950.0,2018.0,61,71,0,80.3,0.83,1.29,0.209,0.91
+ASN00003003,Broome Airport,Australia,AS,,-17.9475,122.2353,7.4,South,tropical,core,94203,True,1950.0,2025.0,76,76,0,100.0,0.62,0.7,0.083,0.36
+ASN00031011,Cairns Aero,Australia,AS,,-16.8736,145.7458,2.2,South,tropical,core,94287,False,1950.0,2025.0,76,75,0,100.0,0.43,0.37,0.122,0.59
+ASN00037010,Camooweal Township,Australia,AS,,-19.9225,138.1214,231.2,South,tropical,core,94255,False,1950.0,2025.0,68,73,0,89.5,0.91,1.32,0.12,0.48
+ASN00009518,Cape Leeuwin,Australia,AS,,-34.3728,115.1358,13.0,South,subtropical,core,94601,True,1950.0,2025.0,76,76,0,100.0,0.41,0.44,0.154,0.74
+ASN00090015,Cape Otway Lighthouse,Australia,AS,,-38.8556,143.5128,82.0,South,temperate,core,94842,True,1950.0,2025.0,68,76,0,89.5,0.34,0.69,0.164,0.7
+ASN00006011,Carnarvon Airport,Australia,AS,,-24.8878,113.67,4.0,South,subtropical,core,94300,True,1950.0,2025.0,76,75,0,100.0,0.62,0.66,0.176,0.77
+ASN00018012,Ceduna Amo,Australia,AS,,-32.1297,133.6976,15.3,South,subtropical,core,94653,False,1950.0,2025.0,76,76,0,100.0,0.42,0.46,0.128,0.56
+ASN00044021,Charleville Aero,Australia,AS,,-26.4139,146.2558,301.6,South,subtropical,core,94510,True,1950.0,2025.0,74,75,0,97.4,0.55,1.06,0.292,1.17
+ASN00010536,Corrigin,Australia,AS,,-32.3292,117.8733,295.0,South,subtropical,extended,94633,False,1950.0,2015.0,62,71,0,81.6,0.61,0.73,0.156,0.64
+ASN00014015,Darwin Airport,Australia,AS,,-12.4239,130.8925,30.4,South,tropical,core,94120,True,1950.0,2025.0,75,76,0,98.7,0.53,0.63,0.108,0.39
+ASN00085072,East Sale Airport,Australia,AS,,-38.1156,147.1322,4.6,South,temperate,core,94907,True,1950.0,2025.0,76,76,0,100.0,0.31,1.22,0.14,0.55
+ASN00002012,Halls Creek Airport,Australia,AS,,-18.2292,127.6636,422.0,South,tropical,extended,94212,True,1950.0,2018.0,66,73,0,86.8,1.08,0.49,0.044,0.12
+ASN00094029,Hobart (Ellerslie Road),Australia,AS,,-42.8897,147.3278,50.5,South,temperate,core,94970,False,1950.0,2025.0,76,76,0,100.0,0.42,0.46,0.204,0.83
+ASN00012038,Kalgoorlie-Boulder Airport,Australia,AS,,-30.7847,121.4533,365.3,South,subtropical,core,94637,True,1950.0,2025.0,76,71,0,100.0,0.57,0.51,0.178,0.79
+ASN00018044,Kyancutta,Australia,AS,,-33.1332,135.5552,57.0,South,subtropical,core,94657,False,1950.0,2024.0,71,75,0,93.4,0.23,0.58,0.161,0.68
+ASN00087031,Laverton Raaf,Australia,AS,,-37.8565,144.7566,20.1,South,temperate,core,94865,False,1950.0,2025.0,75,76,0,98.7,0.75,0.63,0.182,0.66
+ASN00007045,Meekatharra Airport,Australia,AS,,-26.6136,118.5372,517.0,South,subtropical,core,94430,True,1951.0,2025.0,75,73,0,98.7,0.77,0.8,0.217,0.91
+ASN00076031,Mildura Airport,Australia,AS,,-34.2358,142.0867,50.0,South,subtropical,core,94693,True,1950.0,2025.0,76,75,0,100.0,0.45,0.68,0.156,0.73
+ASN00026021,Mount Gambier Aero,Australia,AS,,-37.7473,140.7739,63.0,South,temperate,core,94821,False,1950.0,2025.0,76,76,0,100.0,0.36,0.55,0.198,0.85
+ASN00005017,Onslow Airport,Australia,AS,,-21.6689,115.1092,10.5,South,tropical,extended,95305,False,1950.0,2025.0,51,41,0,67.1,0.38,0.39,0.237,1.2
+ASN00017043,Oodnadatta Airport,Australia,AS,,-27.5553,135.4456,116.5,South,subtropical,core,94476,True,1950.0,2025.0,62,63,0,81.6,0.43,0.61,0.18,0.79
+ASN00009021,Perth Airport,Australia,AS,,-31.9275,115.9764,15.4,South,subtropical,core,94610,False,1950.0,2025.0,76,76,0,100.0,0.5,1.42,0.238,1.01
+ASN00004032,Port Hedland Airport,Australia,AS,,-20.3725,118.6317,6.4,South,tropical,core,94312,True,1950.0,2025.0,76,74,0,100.0,0.35,1.07,0.223,0.97
+ASN00039083,Rockhampton Aero,Australia,AS,,-23.3753,150.4775,10.4,South,tropical,core,94374,False,1950.0,2025.0,76,72,0,100.0,0.51,0.7,0.242,1.04
+ASN00066037,Sydney Airport Amo,Australia,AS,,-33.9465,151.1731,6.0,South,subtropical,core,94767,False,1950.0,2025.0,76,76,0,100.0,0.6,0.76,0.325,1.48
+ASN00032040,Townsville Aero,Australia,AS,,-19.2483,146.7661,4.3,South,tropical,core,94294,False,1950.0,2025.0,76,76,0,100.0,0.4,0.75,0.197,0.83
+ASN00072150,Wagga Wagga Amo,Australia,AS,,-35.1583,147.4573,212.0,South,temperate,core,94910,True,1950.0,2025.0,76,71,0,100.0,0.5,1.03,0.197,0.95
+ASN00061078,Williamtown Raaf,Australia,AS,,-32.7932,151.8359,9.0,South,subtropical,core,94776,False,1951.0,2025.0,75,62,0,98.7,0.38,1.16,0.18,0.79
+ASN00016001,Woomera Aerodrome,Australia,AS,,-31.1558,136.8054,166.6,South,subtropical,core,94659,False,1950.0,2025.0,76,74,0,100.0,0.4,0.46,0.22,0.97
+ASN00058012,Yamba Pilot Station,Australia,AS,,-29.4333,153.3633,27.4,South,subtropical,core,94589,True,1957.0,2025.0,68,76,0,89.5,0.33,0.43,0.236,0.93
+AU000006306,Salzburg,Austria,AU,,47.8,13.0,437.0,North,temperate,core,11150,False,1950.0,2025.0,75,71,6,98.7,0.74,0.62,0.359,1.6
+AU000005901,Wien,Austria,AU,,48.2331,16.35,199.0,North,temperate,core,11035,True,1950.0,2025.0,75,75,61,98.7,0.77,0.57,0.368,1.63
+BKM00014654,Sarajevo,Bosnia and Herzegovina,BK,,43.8678,18.4228,630.0,North,temperate,core,14654,False,1950.0,2025.0,76,75,0,100.0,0.7,0.64,0.336,1.52
+CAN07060400,Bagotville A,Canada,CA,QC,48.3333,-71.0,159.1,North,temperate,core,71727,True,1951.0,2025.0,74,74,62,97.4,0.87,1.11,0.202,1.15
+CAN01090660,Barkerville,Canada,CA,BC,53.0692,-121.5147,1283.0,North,temperate,extended,,False,1952.0,2025.0,58,57,17,76.3,0.58,0.98,0.199,0.92
+CAN07080468,Barrage Temiscamingue,Canada,CA,QC,46.7097,-79.1011,181.4,North,temperate,core,71732,False,1953.0,2025.0,66,63,14,86.8,0.75,0.81,0.172,0.98
+CAN03011240,Camrose,Canada,CA,AB,53.05,-112.8167,739.0,North,temperate,core,71254,False,1950.0,2025.0,70,64,5,92.1,1.66,1.44,0.197,0.83
+CAN01021830,Comox A,Canada,CA,BC,49.7167,-124.9,25.6,North,temperate,core,71893,False,1950.0,2025.0,76,76,63,100.0,0.83,0.4,0.226,0.94
+CAN08401300,Corner Brook,Canada,CA,NL,48.95,-57.95,4.6,North,temperate,core,,False,1950.0,2025.0,75,76,42,98.7,1.04,0.48,0.179,0.84
+CAN01032730,Estevan Point,Canada,CA,BC,49.3833,-126.5431,5.8,North,temperate,core,,False,1951.0,2024.0,72,73,67,94.7,0.87,0.42,0.176,0.81
+CAN02401200,Eureka A,Canada,CA,NU,79.9833,-85.9333,10.4,North,polar,extended,71917,True,1950.0,2015.0,66,66,56,86.8,1.45,0.36,0.253,1.62
+CAN05050920,Flin Flon,Canada,CA,MB,54.7667,-101.8833,320.0,North,temperate,extended,,False,1950.0,2020.0,69,65,27,90.8,0.99,0.71,0.292,1.34
+CAN01173210,Golden A,Canada,CA,BC,51.2992,-116.9822,784.9,North,temperate,core,71173,False,1950.0,2025.0,73,73,41,96.1,1.11,1.4,0.166,0.77
+CAN08501900,Goose Bay A,Canada,CA,NL,53.3167,-60.4167,48.8,North,temperate,core,71816,True,1950.0,2025.0,75,75,62,98.7,1.46,1.19,0.134,0.86
+CAN08202000,Greenwood A,Canada,CA,NS,44.9833,-64.9167,28.0,North,temperate,core,71397,False,1950.0,2025.0,76,76,63,100.0,1.15,1.19,0.197,1.0
+CAN02100630,Haines Junction,Canada,CA,YT,60.7725,-137.5803,595.3,North,subpolar,extended,71505,False,1950.0,2025.0,58,42,12,76.3,2.02,0.97,0.417,1.91
+CAN08502400,Hopedale (Aut),Canada,CA,NL,55.45,-60.2167,11.9,North,subpolar,extended,71900,False,1950.0,2025.0,50,35,28,65.8,1.22,0.71,0.15,1.29
+CAN04013480,Indian Head Cda,Canada,CA,SK,50.55,-103.65,579.1,North,temperate,core,71515,False,1950.0,2025.0,75,75,12,98.7,1.52,0.83,0.092,0.2
+CAN07014160,L'Assomption,Canada,CA,QC,45.8094,-73.4347,21.0,North,temperate,core,71524,False,1950.0,2025.0,74,71,33,97.4,0.88,0.56,0.204,1.16
+CAN01054500,Langara,Canada,CA,BC,54.2552,-133.058,42.7,North,temperate,core,71899,False,1950.0,2025.0,74,76,70,97.4,0.95,0.61,0.165,0.71
+CAN07024280,Lennoxville,Canada,CA,QC,45.3689,-71.8236,181.0,North,temperate,core,71611,False,1950.0,2025.0,74,74,32,97.4,0.7,0.81,0.176,0.9
+CAN06105976,Ottawa Cda,Canada,CA,ON,45.3833,-75.7167,79.2,North,temperate,core,,False,1950.0,2025.0,75,75,63,98.7,0.81,0.61,0.277,1.44
+CAN06016525,Pickle Lake (Aut),Canada,CA,ON,51.4492,-90.2178,390.8,North,temperate,extended,71835,False,1956.0,2025.0,47,47,27,61.8,0.77,0.41,0.314,1.69
+CAN04047240,Scott Cda,Canada,CA,SK,52.3597,-108.8347,659.6,North,temperate,core,71489,False,1950.0,2025.0,75,75,12,98.7,0.81,1.89,0.216,0.92
+CAN01168520,Vavenby,Canada,CA,BC,51.5761,-119.7781,445.0,North,temperate,core,,False,1950.0,2025.0,71,72,27,93.4,0.87,1.2,0.228,0.96
+EN000026242,Tartu-Toravere,Estonia,EN,,58.2639,26.4614,70.0,North,subpolar,core,26242,True,1950.0,2025.0,76,76,0,100.0,0.85,0.65,0.397,1.82
+ENE00100914,Vilsandi,Estonia,EN,,58.3831,21.8153,6.0,North,subpolar,core,26214,False,1950.0,2025.0,75,75,73,98.7,0.68,0.43,0.372,1.71
+EN000026249,Voru,Estonia,EN,,57.8458,27.0192,82.0,North,subpolar,core,26249,False,1950.0,2025.0,76,76,69,100.0,0.91,0.54,0.406,1.82
+FI000007501,Sodankyla Aws,Finland,FI,,67.3678,26.6328,179.0,North,polar,extended,02836,True,1950.0,2025.0,76,52,0,100.0,1.31,0.47,0.391,1.79
+FRE00104036,Abbeville,France,FR,,50.1358,1.8339,69.0,North,temperate,core,07005,False,1950.0,2025.0,76,76,0,100.0,1.02,0.98,0.296,1.36
+FRE00106209,Ajaccio,France,FR,,41.9181,8.7928,5.0,North,temperate,core,07761,False,1950.0,2025.0,76,76,0,100.0,0.57,0.35,0.316,1.53
+FRE00104124,Bastia,France,FR,,42.5406,9.4853,10.0,North,temperate,core,07790,False,1950.0,2025.0,76,76,0,100.0,0.7,1.46,0.278,1.29
+FRM00007207,Belle Ile - Le Talut,France,FR,,47.2942,-3.2181,34.0,North,temperate,core,07207,False,1950.0,2025.0,76,76,0,100.0,0.72,0.51,0.234,1.09
+FR000007255,Bourges,France,FR,,47.0592,2.3594,161.0,North,temperate,core,07255,True,1950.0,2025.0,76,76,0,100.0,0.67,0.64,0.302,1.47
+FRE00104484,Brest-Guipavas,France,FR,,48.4442,-4.4117,94.0,North,temperate,core,07110,False,1950.0,2025.0,76,76,0,100.0,0.5,0.65,0.23,1.11
+FRE00104112,Embrun,France,FR,,44.5656,6.5019,871.0,North,temperate,core,07591,False,1950.0,2025.0,76,76,0,100.0,0.53,0.73,0.328,1.5
+FRE00104040,Lille-Lesquin,France,FR,,50.57,3.0975,47.0,North,temperate,core,07015,False,1950.0,2025.0,76,76,0,100.0,1.0,0.55,0.382,1.77
+FR069029001,Lyon - St Exupery,France,FR,,45.7264,5.0778,235.0,North,temperate,core,07480,False,1950.0,2025.0,76,76,0,100.0,0.91,0.67,0.382,1.88
+FR000007650,Marseilles-Marignane,France,FR,,43.4378,5.2158,9.0,North,temperate,core,07650,True,1950.0,2025.0,76,76,0,100.0,0.6,1.11,0.348,1.59
+FRE00171623,Pte De Chassiron,France,FR,,46.0467,-1.4117,11.0,North,temperate,core,07314,False,1950.0,2025.0,76,76,0,100.0,0.6,0.55,0.239,1.14
+FR000007130,Rennes-St Jacques,France,FR,,48.0689,-1.7339,36.0,North,temperate,core,07130,True,1950.0,2025.0,76,76,0,100.0,0.82,0.86,0.261,1.26
+FR000007190,Strasbourg-Entzheim,France,FR,,48.5492,7.6403,150.0,North,temperate,core,07190,True,1950.0,2025.0,76,76,0,100.0,0.87,0.88,0.383,1.77
+FR000007630,Toulouse-Blagnac,France,FR,,43.6208,1.3789,151.0,North,temperate,core,07630,True,1950.0,2025.0,76,76,0,100.0,0.65,0.62,0.382,1.82
+GM000004063,Bamberg,Germany,GM,,49.8753,10.9217,240.0,North,temperate,core,10675,False,1950.0,2025.0,76,76,63,100.0,0.7,1.15,0.249,1.16
+GM000001474,Bremen-Seefahrtschule,Germany,GM,,53.1017,8.7842,4.0,North,temperate,core,10224,False,1950.0,2025.0,76,76,73,100.0,1.34,0.64,0.229,0.95
+GME00120934,Feldberg/Schwarzwald,Germany,GM,,47.8756,8.0044,1490.0,North,temperate,core,10908,False,1950.0,2025.0,76,75,69,100.0,0.79,0.37,0.311,1.41
+GME00102348,Fichtelberg,Germany,GM,,50.4292,12.9553,1213.0,North,temperate,core,10578,False,1950.0,2025.0,76,74,74,100.0,0.72,0.46,0.295,1.25
+GM000010147,Hamburg Fuhlsbuettel,Germany,GM,,53.635,9.99,11.0,North,temperate,core,10147,True,1950.0,2025.0,76,76,76,100.0,0.73,0.56,0.297,1.33
+GM000010962,Hohenpeissenberg,Germany,GM,,47.8017,11.0117,977.0,North,temperate,core,10962,True,1950.0,2025.0,76,76,73,100.0,0.76,0.57,0.365,1.6
+GM000010393,Lindenberg,Germany,GM,,52.2094,14.1203,98.0,North,temperate,core,10393,True,1950.0,2025.0,76,75,73,100.0,0.77,0.52,0.303,1.28
+GME00102185,List/Sylt,Germany,GM,,55.0125,8.4125,26.0,North,subpolar,core,10020,False,1950.0,2025.0,76,76,68,100.0,0.84,0.26,0.336,1.47
+GME00102212,Rostock-Warnemunde,Germany,GM,,54.1817,12.0819,4.0,North,temperate,core,10170,False,1950.0,2025.0,76,75,69,100.0,0.69,0.42,0.356,1.59
+GME00102193,Schleswig,Germany,GM,,54.5289,9.5492,43.0,North,temperate,core,10035,False,1950.0,2025.0,76,76,74,100.0,0.68,0.48,0.311,1.38
+GL000004360,Tasiilaq,Greenland,GL,,65.5997,-37.6331,50.0,North,subpolar,extended,04360,True,1950.0,2023.0,65,17,11,85.5,1.76,0.89,0.172,1.1
+GQW00041406,Guam International Airport,Guam,GQ,GU,13.4333,144.8,77.4,North,tropical,core,91212,True,1950.0,2025.0,76,76,67,100.0,0.55,1.83,0.146,0.6
+HUE00100247,Budapest,Hungary,HU,,47.5108,19.0206,153.0,North,temperate,core,,False,1950.0,2025.0,76,76,37,100.0,0.78,0.75,0.346,1.52
+HUE00152455,Szombathely,Hungary,HU,,47.1981,16.6478,201.0,North,temperate,core,,False,1950.0,2025.0,76,76,0,100.0,0.64,0.86,0.368,1.64
+IC000004097,Dalatangi,Iceland,IC,,65.2681,-13.5756,9.0,North,subpolar,extended,04197,False,1950.0,2025.0,74,48,0,97.4,1.25,0.57,0.198,0.88
+IC000004013,Stykkisholmur,Iceland,IC,,65.0739,-22.7333,13.0,North,subpolar,extended,04013,True,1950.0,2025.0,76,48,0,100.0,0.96,0.64,0.174,0.94
+EI000003969,Dublin Phoenix Park,Ireland,EI,,53.3639,-6.3192,49.0,North,temperate,extended,03969,False,1950.0,2025.0,70,69,0,92.1,0.57,0.71,0.203,1.01
+JNM00001001,Jan Mayen,Jan Mayen,JN,,70.9331,-8.6667,10.0,North,polar,core,01001,True,1951.0,2025.0,75,76,11,98.7,2.18,0.67,0.375,1.79
+LH000026509,Klaipeda,Lithuania,LH,,55.7331,21.0667,6.0,North,subpolar,extended,26509,False,1950.0,2025.0,61,57,0,80.3,0.79,0.79,0.331,1.42
+NLM00006260,De Bilt,Netherlands,NL,,52.0989,5.1794,2.0,North,temperate,core,06260,True,1950.0,2025.0,76,76,70,100.0,0.67,0.49,0.31,1.42
+NO000099710,Bjoernoeya,Norway,NO,,74.5167,19.0167,16.0,North,polar,core,01028,True,1950.0,2025.0,76,76,12,100.0,2.5,0.62,0.4,1.99
+NOE00105476,Hopen,Norway,NO,,76.5,25.0667,6.0,North,polar,core,,False,1950.0,2025.0,76,76,10,100.0,3.35,0.84,0.606,2.92
+NOM00001492,Oslo Blindern,Norway,NO,,59.9428,10.7206,94.0,North,subpolar,core,01492,False,1950.0,2025.0,76,76,74,100.0,0.98,0.37,0.333,1.55
+NOE00109671,Sauda,Norway,NO,,59.6483,6.3631,5.0,North,subpolar,core,,False,1950.0,2025.0,76,74,72,100.0,0.78,0.61,0.316,1.45
+NOE00109746,Tafjord,Norway,NO,,62.2333,7.4167,15.0,North,subpolar,core,,False,1954.0,2025.0,71,76,62,93.4,0.61,0.55,0.25,1.11
+NO000001026,Tromso,Norway,NO,,69.6539,18.9281,100.0,North,polar,core,01026,True,1950.0,2025.0,76,76,73,100.0,0.76,0.42,0.245,1.12
+NOE00105492,Utsira Fyr,Norway,NO,,59.3078,4.8781,55.0,North,subpolar,core,,False,1950.0,2025.0,76,75,66,100.0,0.71,0.26,0.232,1.13
+NOE00112071,Vaernes,Norway,NO,,63.5,10.89,12.0,North,subpolar,core,01271,False,1950.0,2025.0,76,76,64,100.0,0.65,0.56,0.284,1.3
+NOE00105494,Vardoe,Norway,NO,,70.3669,31.0844,14.0,North,polar,core,,False,1950.0,2025.0,76,76,10,100.0,0.94,0.26,0.292,1.4
+RQC00663431,Dos Bocas,Puerto Rico,RQ,PR,18.3361,-66.6667,61.0,North,tropical,extended,,False,1953.0,2025.0,56,68,52,73.7,0.79,1.63,-0.021,-0.09
+RQC00664193,Guayama 1Sw,Puerto Rico,RQ,PR,17.9797,-66.1264,41.5,North,tropical,extended,,False,1950.0,2025.0,50,51,51,65.8,0.69,1.21,0.004,-0.01
+ROE00100829,Arad,Romania,RO,,46.1331,21.35,117.0,North,temperate,core,,False,1950.0,2025.0,76,76,0,100.0,0.86,0.82,0.259,1.14
+ROE00100900,Buzau,Romania,RO,,45.1331,26.85,97.0,North,temperate,core,15350,False,1951.0,2025.0,75,76,0,98.7,0.8,1.04,0.289,1.29
+ROE00100901,Calarasi,Romania,RO,,44.2,27.3331,19.0,North,temperate,core,,False,1950.0,2025.0,76,76,0,100.0,0.65,0.68,0.297,1.32
+ROE00100903,Drobeta Turnu Severin,Romania,RO,,44.6331,22.6331,77.0,North,temperate,core,,False,1950.0,2025.0,76,76,0,100.0,0.64,0.63,0.316,1.4
+RSM00029467,Achinsk,Russia,RS,,56.28,90.5,265.0,North,subpolar,extended,29467,False,1950.0,2018.0,69,75,0,90.8,0.88,0.97,0.427,1.74
+RSM00023383,Agata,Russia,RS,,66.8797,93.47,277.0,North,polar,extended,23383,True,1951.0,2016.0,60,65,0,78.9,1.18,0.6,0.374,1.37
+RSM00030859,Aginskoe,Russia,RS,,51.1,114.52,680.0,North,temperate,extended,30859,False,1951.0,2018.0,67,72,0,88.2,0.78,1.21,0.217,1.05
+RSM00031168,Ajan,Russia,RS,,56.45,138.15,6.0,North,subpolar,extended,31168,True,1950.0,2019.0,70,72,0,92.1,0.86,0.66,0.269,1.05
+RSM00037663,Akhty,Russia,RS,,41.47,47.7294,1047.0,North,temperate,extended,37663,False,1950.0,2018.0,68,68,0,89.5,0.68,0.73,0.205,0.89
+RSM00028719,Aksakovo,Russia,RS,,54.0,54.2,348.0,North,temperate,extended,28719,False,1950.0,2018.0,68,75,0,89.5,0.86,0.36,0.292,1.35
+RSM00031004,Aldan,Russia,RS,,58.6167,125.0331,678.0,North,subpolar,extended,31004,True,1951.0,2018.0,67,68,0,88.2,0.94,0.59,0.211,0.87
+RSM00034391,Aleksandrov Gaj,Russia,RS,,50.15,48.55,23.0,North,temperate,extended,34391,False,1950.0,2018.0,69,69,0,90.8,1.07,0.82,0.381,1.69
+RSM00023955,Aleksandrovskoe,Russia,RS,,60.4331,77.8667,47.0,North,subpolar,extended,23955,True,1950.0,2018.0,69,75,0,90.8,1.0,0.6,0.346,1.43
+RSM00023022,Amderma,Russia,RS,,69.75,61.7,53.0,North,polar,extended,23022,False,1950.0,2018.0,68,73,0,89.5,1.91,0.45,0.352,1.48
+RSM00025563,Anadyr,Russia,RS,,64.7831,177.5667,64.0,North,subpolar,extended,25563,True,1952.0,2018.0,66,75,0,86.8,1.43,0.43,0.3,1.49
+RSM00025956,Apuka,Russia,RS,,60.43,169.67,3.0,North,subpolar,extended,25956,False,1954.0,2018.0,52,60,0,68.4,0.84,0.65,0.216,0.79
+RSM00022550,Arhangelsk,Russia,RS,,64.5,40.7331,8.0,North,subpolar,extended,22550,True,1950.0,2018.0,69,69,0,90.8,1.26,0.88,0.205,1.05
+RSM00031594,Arhara,Russia,RS,,49.4167,130.0831,133.0,North,temperate,extended,31594,False,1950.0,2018.0,69,71,0,90.8,1.06,0.7,0.246,1.1
+RSM00030554,Bagdarin,Russia,RS,,54.47,113.58,901.0,North,temperate,extended,30554,True,1950.0,2018.0,69,72,0,90.8,0.76,1.47,0.301,1.1
+RSM00030627,Bajandaj,Russia,RS,,53.1,105.53,757.0,North,temperate,extended,30627,False,1950.0,2018.0,69,74,0,90.8,1.01,0.53,0.249,1.05
+RSM00023891,Bajkit,Russia,RS,,61.6667,96.3667,256.0,North,subpolar,extended,23891,True,1952.0,2018.0,67,71,0,88.2,1.04,1.1,0.292,1.07
+RSM00030612,Balagansk,Russia,RS,,54.0,103.07,428.0,North,temperate,extended,30612,False,1950.0,2018.0,68,72,0,89.5,0.91,1.2,0.335,1.39
+RSM00020667,Bely Island,Russia,RS,,73.33,70.0294,6.0,North,polar,extended,20667,True,1950.0,2017.0,53,48,0,69.7,2.16,0.6,0.455,2.65
+RSM00023631,Berezovo,Russia,RS,,63.93,65.05,27.0,North,subpolar,extended,23631,True,1950.0,2018.0,69,74,0,90.8,1.23,0.96,0.236,0.96
+RSM00029939,Bijsk Zonalnaja,Russia,RS,,52.68,84.95,224.0,North,temperate,extended,29939,True,1950.0,2018.0,68,74,0,89.5,1.01,0.69,0.342,1.41
+RSM00031510,Blagovescensk,Russia,RS,,50.25,127.5,130.0,North,temperate,extended,31510,False,1950.0,2018.0,69,74,0,90.8,0.63,0.47,0.369,1.62
+RSM00034110,Bogoroditskoye-Fenino,Russia,RS,,51.17,37.35,223.0,North,temperate,extended,34110,False,1950.0,2018.0,68,75,0,89.5,0.84,0.48,0.313,1.36
+RSM00031439,Bogorodskoe,Russia,RS,,52.38,140.47,33.0,North,temperate,extended,31439,False,1950.0,2023.0,72,71,0,94.7,0.73,0.45,0.336,1.4
+RSM00029282,Bogucany,Russia,RS,,58.3831,97.45,131.0,North,subpolar,extended,29282,True,1950.0,2018.0,69,75,0,90.8,1.06,1.13,0.375,1.52
+RSM00031174,Bolsoy Santar,Russia,RS,,54.83,137.53,9.0,North,temperate,extended,31174,False,1950.0,2019.0,68,74,0,89.5,1.04,1.87,0.195,0.85
+RSM00031253,Bomnak,Russia,RS,,54.7167,128.8667,365.0,North,temperate,extended,31253,True,1950.0,2018.0,67,67,0,88.2,0.94,1.07,0.388,1.6
+RSM00023884,Bor,Russia,RS,,61.6,90.0167,62.0,North,subpolar,extended,23884,True,1950.0,2018.0,68,74,0,89.5,0.94,0.71,0.303,1.27
+RSM00030965,Borzja,Russia,RS,,50.4,116.5167,675.0,North,temperate,extended,30965,True,1950.0,2018.0,69,70,0,90.8,0.99,1.06,0.26,1.18
+RSM00025927,Brohovo,Russia,RS,,59.65,154.27,7.0,North,subpolar,extended,25927,True,1950.0,2018.0,59,68,0,77.6,0.97,0.45,0.27,1.21
+RSM00025034,Buhta Ambarcik,Russia,RS,,69.62,162.3,24.0,North,polar,extended,25034,False,1960.0,2018.0,53,53,0,69.7,1.66,0.83,0.471,2.06
+RSM00030372,Chara,Russia,RS,,56.9,118.2667,709.0,North,subpolar,extended,30372,True,1950.0,2018.0,69,70,0,90.8,0.6,0.75,0.347,1.44
+RSM00031371,Chernjaevo,Russia,RS,,52.78,126.0,208.0,North,temperate,extended,31371,False,1950.0,2025.0,68,73,0,89.5,0.75,0.62,0.356,1.5
+RSM00030758,Chita,Russia,RS,,52.0831,113.4831,671.0,North,temperate,extended,30758,True,1950.0,2018.0,69,75,0,90.8,0.82,1.12,0.392,1.87
+RSM00021946,Chokurdah,Russia,RS,,70.6167,147.8831,44.0,North,polar,extended,21946,True,1950.0,2018.0,69,70,0,90.8,1.14,0.38,0.377,1.52
+RSM00031873,Dalnerechensk,Russia,RS,,45.8667,133.733,97.0,North,temperate,extended,31873,True,1950.0,2023.0,71,67,0,93.4,0.62,0.51,0.309,1.36
+RSM00037470,Derbent,Russia,RS,,42.07,48.3,-19.0,North,temperate,extended,37470,True,1950.0,2018.0,66,68,0,86.8,0.91,0.54,0.319,1.37
+RSM00020674,Dikson,Russia,RS,,73.5,80.4,42.0,North,polar,extended,20674,True,1950.0,2018.0,69,71,0,90.8,1.73,0.54,0.448,2.08
+RSM00030695,Dzalinda,Russia,RS,,53.5,123.9,266.0,North,temperate,extended,30695,False,1950.0,2018.0,68,69,0,89.5,0.82,0.86,0.28,1.17
+RSM00024143,Dzardzan,Russia,RS,,68.73,124.0,38.0,North,polar,extended,24143,True,1950.0,2017.0,59,68,0,77.6,0.96,0.49,0.169,0.61
+RSM00030089,Dzhikimda,Russia,RS,,59.02,121.77,174.0,North,subpolar,extended,30089,False,1950.0,2018.0,61,70,0,80.3,0.84,0.62,0.41,1.86
+RSM00028440,Ekaterinburg,Russia,RS,,56.8331,60.6331,281.0,North,subpolar,extended,28440,False,1950.0,2018.0,69,69,0,90.8,1.02,0.49,0.32,1.45
+RSM00031707,Ekaterino-Nikolskoe,Russia,RS,,47.7331,130.9667,72.0,North,temperate,extended,31707,True,1950.0,2019.0,69,71,0,90.8,0.55,0.91,0.254,1.03
+RSM00031329,Ekimchan,Russia,RS,,53.0831,132.983,540.0,North,temperate,extended,31329,True,1952.0,2018.0,66,74,0,86.8,1.29,1.02,0.23,1.01
+RSM00034476,El-Ton,Russia,RS,,49.1,46.9,6.0,North,temperate,extended,34476,False,1951.0,2018.0,66,68,0,86.8,0.89,0.57,0.347,1.44
+RSM00027648,Elatma,Russia,RS,,54.95,41.7667,136.0,North,temperate,extended,27648,True,1950.0,2018.0,69,69,0,90.8,0.57,0.58,0.336,1.43
+RSM00034861,Elista,Russia,RS,,46.32,44.3,151.0,North,temperate,extended,34861,False,1950.0,2018.0,69,71,0,90.8,0.82,0.48,0.284,1.27
+RSM00029263,Enisejsk,Russia,RS,,58.45,92.15,77.0,North,subpolar,extended,29263,True,1950.0,2018.0,69,71,0,90.8,1.06,0.54,0.4,1.71
+RSM00025356,Enmuveem,Russia,RS,,66.3797,173.33,78.0,North,subpolar,extended,25356,True,1950.0,2018.0,68,68,0,89.5,1.31,0.55,0.323,1.7
+RSM00024817,Erbogacen,Russia,RS,,61.2667,108.0167,284.0,North,subpolar,extended,24817,True,1950.0,2018.0,68,69,0,89.5,1.15,0.99,0.364,1.51
+RSM00036307,Erzin,Russia,RS,,50.27,95.12,1100.0,North,temperate,extended,36307,False,1950.0,2018.0,66,72,0,86.8,1.27,1.68,0.579,2.25
+RSM00020292,Gmo Im.E.K.Fedorova,Russia,RS,,77.72,104.3,12.0,North,polar,extended,20292,True,1950.0,2017.0,53,69,0,69.7,1.58,0.25,0.516,2.74
+RSM00031735,Habarovsk,Russia,RS,,48.5167,135.1167,88.0,North,temperate,extended,31735,False,1953.0,2018.0,66,72,0,86.8,0.83,0.53,0.231,0.97
+RSM00023933,Hanty-Mansijsk,Russia,RS,,61.0167,69.1167,46.0,North,subpolar,extended,23933,True,1950.0,2018.0,67,68,0,88.2,1.9,0.74,0.162,0.93
+RSM00020891,Hatanga,Russia,RS,,71.9831,102.4667,31.0,North,polar,extended,20891,True,1950.0,2018.0,69,70,0,90.8,1.27,0.49,0.447,1.9
+RSM00023274,Igarka,Russia,RS,,67.47,86.57,20.0,North,polar,extended,23274,False,1950.0,2018.0,66,67,0,86.8,1.4,0.53,0.441,1.73
+RSM00025248,Ilirnej,Russia,RS,,67.25,168.97,352.0,North,polar,extended,25248,True,1950.0,2018.0,60,61,0,78.9,1.7,1.61,0.269,1.86
+RSM00031416,Im. Poliny Osipenko,Russia,RS,,52.4167,136.5,73.0,North,temperate,extended,31416,True,1950.0,2023.0,74,72,0,97.4,1.23,0.56,0.367,1.59
+RSM00022292,Indiga,Russia,RS,,67.7,48.77,4.0,North,polar,extended,22292,False,1950.0,2017.0,66,67,0,86.8,1.51,0.57,0.311,1.4
+RSM00030703,Inga,Russia,RS,,52.97,101.98,541.0,North,temperate,extended,30703,False,1952.0,2018.0,54,72,0,71.1,0.57,0.75,0.292,1.19
+RSM00030710,Irkutsk,Russia,RS,,52.2667,104.35,467.0,North,temperate,extended,30710,True,1950.0,2018.0,69,74,0,90.8,1.05,0.43,0.411,1.78
+RSM00024951,Isit,Russia,RS,,60.8167,125.3167,117.0,North,subpolar,extended,24951,False,1950.0,2018.0,69,72,0,90.8,1.07,0.84,0.389,1.75
+RSM00023921,Ivdel,Russia,RS,,60.6831,60.45,93.0,North,subpolar,extended,23921,False,1950.0,2018.0,69,69,0,90.8,1.09,0.49,0.22,0.96
+RSM00024959,Jakutsk,Russia,RS,,62.0167,129.7167,98.0,North,subpolar,extended,24959,True,1950.0,2018.0,69,72,0,90.8,0.98,0.64,0.603,2.39
+RSM00021931,Jubilejnaja,Russia,RS,,70.77,136.22,23.0,North,polar,extended,21931,True,1953.0,2018.0,61,69,0,80.3,1.22,0.87,0.442,1.74
+RSM00032165,Juzhno-Kurilsk,Russia,RS,,44.0167,145.8667,44.0,North,temperate,extended,32165,False,1950.0,2018.0,69,73,0,90.8,0.77,0.46,0.137,0.59
+RSM00032150,Juzhno-Sahalinsk,Russia,RS,,46.95,142.72,22.0,North,temperate,extended,32150,True,1950.0,2018.0,63,73,0,82.9,0.82,0.65,0.274,1.13
+RSM00022217,Kandalaksa,Russia,RS,,67.15,32.35,26.0,North,polar,extended,22217,True,1950.0,2018.0,69,75,0,90.8,1.4,1.15,0.225,1.1
+RSM00022165,Kanin Nos,Russia,RS,,68.65,43.3,47.0,North,polar,extended,22165,True,1950.0,2017.0,65,68,0,85.5,1.34,0.7,0.263,1.14
+RSM00027595,Kazan,Russia,RS,,55.7331,49.2,116.0,North,subpolar,extended,27595,True,1950.0,2018.0,67,69,0,88.2,0.64,0.45,0.459,1.94
+RSM00022520,Kem-Port,Russia,RS,,64.9831,34.8164,7.0,North,subpolar,extended,22520,True,1950.0,2025.0,68,75,0,89.5,1.08,0.45,0.302,1.42
+RSM00030230,Kirensk,Russia,RS,,57.7667,108.0667,256.0,North,subpolar,extended,30230,True,1950.0,2018.0,69,71,0,90.8,1.1,0.69,0.316,1.36
+RSM00027199,Kirov,Russia,RS,,58.6,49.6331,157.0,North,subpolar,extended,27199,False,1950.0,2018.0,69,75,0,90.8,0.53,0.74,0.313,1.36
+RSM00030925,Kjahta,Russia,RS,,50.3667,106.45,791.0,North,temperate,extended,30925,True,1950.0,2018.0,69,72,0,90.8,0.69,0.66,0.317,1.32
+RSM00021921,Kjusjur,Russia,RS,,70.68,127.4,30.0,North,polar,extended,21921,True,1953.0,2018.0,61,69,0,80.3,1.43,0.63,0.355,1.24
+RSM00032389,Kljuchi,Russia,RS,,56.3167,160.8331,28.0,North,subpolar,extended,32389,True,1950.0,2018.0,67,68,0,88.2,0.85,0.46,0.277,1.28
+RSM00022583,Kojnas,Russia,RS,,64.75,47.65,63.0,North,subpolar,extended,22583,False,1950.0,2018.0,69,72,0,90.8,1.27,0.48,0.283,1.32
+RSM00029231,Kolpasevo,Russia,RS,,58.3,82.8831,75.0,North,subpolar,extended,29231,True,1950.0,2018.0,69,71,0,90.8,0.96,0.56,0.339,1.47
+RSM00025503,Korkodon,Russia,RS,,64.75,153.97,97.0,North,subpolar,extended,25503,False,1950.0,2017.0,63,63,0,82.9,1.07,0.62,0.412,1.61
+RSM00022887,Kotlas,Russia,RS,,61.2331,46.7167,56.0,North,subpolar,extended,22887,False,1950.0,2018.0,69,70,0,90.8,0.73,0.58,0.256,1.17
+RSM00037107,Krasnaja Poljana,Russia,RS,,43.6,40.2,566.0,North,temperate,extended,37107,False,1950.0,2019.0,70,75,0,92.1,0.75,0.54,0.227,1.06
+RSM00026976,Krasnaja_Gora,Russia,RS,,53.0,31.6,148.0,North,temperate,extended,26976,False,1950.0,2018.0,68,74,0,89.5,0.72,0.46,0.347,1.47
+RSM00022235,Krasnoshelye,Russia,RS,,67.37,37.03,155.0,North,polar,extended,22235,False,1950.0,2018.0,63,73,0,82.9,1.31,0.51,0.286,1.41
+RSM00028434,Krasnoufimsk,Russia,RS,,56.65,57.7831,205.0,North,subpolar,extended,28434,False,1950.0,2018.0,69,69,0,90.8,1.1,0.92,0.182,1.0
+RSM00030935,Krasnyj Chikoj,Russia,RS,,50.37,108.75,770.0,North,temperate,extended,30935,False,1950.0,2018.0,69,71,0,90.8,0.89,0.73,0.331,1.59
+RSM00031845,Krasnyj Jar,Russia,RS,,46.53,135.3,128.0,North,temperate,extended,31845,False,1950.0,2023.0,73,74,0,96.1,0.96,0.97,0.258,1.13
+RSM00028661,Kurgan,Russia,RS,,55.4667,65.4,73.0,North,subpolar,extended,28661,False,1950.0,2018.0,69,69,0,90.8,0.84,0.89,0.301,1.31
+RSM00030949,Kyra,Russia,RS,,49.5667,111.9667,907.0,North,temperate,extended,30949,True,1950.0,2018.0,69,71,0,90.8,0.43,1.05,0.227,0.95
+RSM00036096,Kyzyl,Russia,RS,,51.72,94.5,626.0,North,temperate,extended,36096,False,1950.0,2018.0,66,70,0,86.8,1.35,0.5,0.57,2.39
+RSM00023867,Laryak,Russia,RS,,61.1,80.25,55.0,North,subpolar,extended,23867,False,1950.0,2018.0,67,71,0,88.2,1.27,0.89,0.285,1.37
+RSM00024923,Lensk,Russia,RS,,60.72,114.88,241.0,North,subpolar,extended,24923,False,1950.0,2018.0,61,64,0,80.3,0.85,0.78,0.221,0.8
+RSM00028064,Leusi,Russia,RS,,59.6167,65.7167,70.0,North,subpolar,extended,28064,True,1950.0,2018.0,69,75,0,90.8,0.88,0.4,0.205,1.02
+RSM00025913,Magadan,Russia,RS,,59.55,150.7831,115.0,North,subpolar,extended,25913,False,1950.0,2018.0,69,75,0,90.8,0.76,0.42,0.29,1.23
+RSM00028666,Makuschino,Russia,RS,,55.25,67.3,140.0,North,subpolar,extended,28666,False,1950.0,2018.0,65,68,0,85.5,1.12,0.81,0.247,1.12
+RSM00020744,Maliye_Karmakuly,Russia,RS,,72.3794,52.73,18.0,North,polar,extended,20744,True,1950.0,2017.0,61,68,0,80.3,2.21,0.63,0.426,1.79
+RSM00025551,Markovo,Russia,RS,,64.6831,170.4167,25.0,North,subpolar,extended,25551,True,1950.0,2018.0,69,73,0,90.8,1.3,0.6,0.272,1.49
+RSM00023032,Marre-Sale,Russia,RS,,69.72,66.8194,24.0,North,polar,extended,23032,False,1950.0,2017.0,61,72,0,80.3,1.76,0.47,0.395,1.97
+RSM00037054,Mineral-Nye-Vody,Russia,RS,,44.2,43.1,316.0,North,temperate,extended,37054,False,1950.0,2018.0,65,66,0,85.5,0.89,0.84,0.301,1.19
+RSM00029866,Minusinsk,Russia,RS,,53.7167,91.7,254.0,North,temperate,extended,29866,True,1950.0,2018.0,69,74,0,90.8,0.89,0.44,0.355,1.38
+RSM00030673,Mogoca,Russia,RS,,53.75,119.7331,624.0,North,temperate,extended,30673,True,1950.0,2018.0,69,72,0,90.8,0.82,0.53,0.303,1.32
+RSM00022113,Murmansk,Russia,RS,,68.9667,33.0497,57.0,North,polar,extended,22113,True,1950.0,2018.0,69,75,0,90.8,1.12,0.32,0.25,1.1
+RSM00032099,Mys Terpenij,Russia,RS,,48.65,144.7297,33.0,North,temperate,extended,32099,False,1951.0,2018.0,64,71,0,84.2,0.86,0.79,0.196,0.73
+RSM00030493,Nagornyj,Russia,RS,,55.97,124.88,860.0,North,subpolar,extended,30493,False,1950.0,2018.0,68,68,0,89.5,1.03,0.6,0.284,1.13
+RSM00023205,Narjan Mar,Russia,RS,,67.6331,53.0331,5.0,North,polar,extended,23205,True,1950.0,2018.0,69,70,0,90.8,1.73,0.47,0.357,1.43
+RSM00029752,Nenastnaja,Russia,RS,,54.75,88.82,1186.0,North,temperate,extended,29752,False,1950.0,2018.0,63,72,0,82.9,0.66,0.71,0.321,1.31
+RSM00027066,Nikolsk,Russia,RS,,59.53,45.45,141.0,North,subpolar,extended,27066,False,1950.0,2018.0,69,71,0,90.8,0.92,0.87,0.4,1.77
+RSM00032618,Nikolskoye/Beringa Ostrov,Russia,RS,,55.2,165.98,16.0,North,subpolar,extended,32618,True,1950.0,2018.0,65,67,0,85.5,0.62,0.49,0.179,0.76
+RSM00029698,Nizhneudinsk,Russia,RS,,54.8831,99.0331,411.0,North,temperate,extended,29698,False,1950.0,2018.0,69,75,0,90.8,0.89,0.74,0.344,1.5
+RSM00027459,Niznij Novgorod,Russia,RS,,56.2667,44.0,161.0,North,subpolar,extended,27459,False,1950.0,2018.0,69,73,0,90.8,0.54,0.39,0.336,1.57
+RSM00022854,Njandoma,Russia,RS,,61.7,40.2,233.0,North,subpolar,extended,22854,False,1959.0,2018.0,57,61,0,75.0,0.71,0.39,0.362,1.42
+RSM00032053,Nogliki,Russia,RS,,51.92,143.13,35.0,North,temperate,extended,32053,False,1952.0,2023.0,67,72,0,88.2,0.75,0.64,0.363,1.47
+RSM00031388,Norsk,Russia,RS,,52.35,129.9167,207.0,North,temperate,extended,31388,False,1951.0,2018.0,66,73,0,86.8,1.8,0.6,0.181,0.78
+RSM00023242,Novy-Port,Russia,RS,,67.6994,72.9494,12.0,North,polar,extended,23242,False,1950.0,2017.0,66,67,0,86.8,1.46,0.41,0.352,1.62
+RSM00031088,Ohotsk,Russia,RS,,59.3667,143.2164,5.0,North,subpolar,extended,31088,True,1950.0,2020.0,71,74,0,93.4,0.85,0.32,0.325,1.34
+RSM00024688,Ojmjakon,Russia,RS,,63.25,143.15,740.0,North,subpolar,extended,24688,True,1950.0,2018.0,66,71,0,86.8,1.38,0.93,0.391,1.38
+RSM00023734,Oktyabr Skoye,Russia,RS,,62.45,66.05,70.0,North,subpolar,extended,23734,False,1950.0,2018.0,65,68,0,85.5,1.15,0.9,0.297,1.33
+RSM00024944,Olekminsk,Russia,RS,,60.4,120.4167,223.0,North,subpolar,extended,24944,False,1950.0,2018.0,69,72,0,90.8,1.05,0.51,0.241,0.91
+RSM00025428,Omolon,Russia,RS,,65.23,160.53,260.0,North,subpolar,extended,25428,False,1952.0,2019.0,60,67,0,78.9,1.05,0.71,0.502,2.01
+RSM00028698,Omsk,Russia,RS,,55.0167,73.3831,121.0,North,subpolar,extended,28698,True,1950.0,2018.0,69,69,0,90.8,0.96,0.49,0.311,1.32
+RSM00022641,Onega,Russia,RS,,63.9,38.1167,13.0,North,subpolar,extended,22641,False,1950.0,2018.0,68,69,0,89.5,1.15,0.42,0.248,1.11
+RSM00020087,Ostrov Golomjannyj,Russia,RS,,79.55,90.62,7.0,North,polar,extended,20087,True,1950.0,2017.0,62,63,0,81.6,2.11,0.58,0.457,2.65
+RSM00021432,Ostrov Kotelnyj,Russia,RS,,76.0,137.87,12.0,North,polar,extended,21432,True,1950.0,2018.0,66,69,0,86.8,1.49,0.54,0.412,1.88
+RSM00020069,Ostrov Vize,Russia,RS,,79.5,76.98,10.0,North,polar,extended,20069,True,1950.0,2017.0,64,66,0,84.2,2.76,0.55,0.551,3.08
+RSM00021982,Ostrov Vrangelja,Russia,RS,,70.9831,-178.4833,2.0,North,polar,extended,21982,True,1950.0,2018.0,69,71,0,90.8,1.35,0.37,0.461,2.34
+RSM00025138,Ostrovnoe,Russia,RS,,68.12,164.17,98.0,North,polar,extended,25138,False,1950.0,2018.0,68,71,0,89.5,1.32,0.7,0.468,2.08
+RSM00023418,Pechora,Russia,RS,,65.1167,57.1,53.0,North,subpolar,extended,23418,False,1950.0,2018.0,69,75,0,90.8,1.2,0.44,0.304,1.13
+RSM00028224,Perm,Russia,RS,,58.0167,56.3,171.0,North,subpolar,extended,28224,True,1950.0,2018.0,68,69,0,89.5,0.74,0.47,0.269,1.19
+RSM00032583,Petropavlovsk-Kamchatskij,Russia,RS,,52.9831,158.65,32.0,North,temperate,extended,32583,False,1950.0,2018.0,68,69,0,89.5,0.83,0.37,0.279,1.06
+RSM00022820,Petrozawodsk,Russia,RS,,61.8167,34.2667,110.0,North,subpolar,extended,22820,False,1952.0,2025.0,67,74,0,88.2,0.82,0.61,0.326,1.4
+RSM00023324,Petrun,Russia,RS,,66.43,60.77,58.0,North,subpolar,extended,23324,False,1950.0,2018.0,67,72,0,88.2,1.56,0.5,0.358,1.46
+RSM00031915,Pogranichnyj,Russia,RS,,44.4,131.3831,217.0,North,temperate,extended,31915,False,1950.0,2023.0,73,74,0,96.1,0.55,0.46,0.186,0.86
+RSM00027675,Poretskoye,Russia,RS,,55.18,46.33,121.0,North,subpolar,extended,27675,False,1950.0,2018.0,68,74,0,89.5,0.7,0.69,0.29,1.22
+RSM00032098,Poronajsk,Russia,RS,,49.2167,143.1,7.0,North,temperate,core,32098,True,1950.0,2025.0,73,70,0,96.1,0.91,0.87,0.143,0.45
+RSM00031989,Preobrazhenie,Russia,RS,,42.9,133.9,44.0,North,temperate,core,31989,False,1960.0,2025.0,62,60,0,81.6,0.81,0.53,0.275,1.11
+RSM00036034,Rubcovsk,Russia,RS,,51.5,81.2167,216.0,North,temperate,extended,36034,False,1950.0,2018.0,67,75,0,88.2,1.2,0.77,0.303,1.33
+RSM00031959,Rudnaja Pristan,Russia,RS,,44.4,135.9,27.0,North,temperate,extended,31959,False,1950.0,2022.0,72,72,0,94.7,0.76,0.71,0.16,0.72
+RSM00023527,Saran-Paul,Russia,RS,,64.28,60.88,28.0,North,subpolar,extended,23527,False,1950.0,2018.0,67,74,0,88.2,1.45,0.46,0.268,1.22
+RSM00028418,Sarapul,Russia,RS,,56.47,53.73,125.0,North,subpolar,extended,28418,True,1950.0,2018.0,69,74,0,90.8,0.59,0.38,0.302,1.28
+RSM00021802,Saskylah,Russia,RS,,71.97,114.08,16.0,North,polar,extended,21802,True,1951.0,2018.0,60,62,0,78.9,1.55,0.38,0.386,1.48
+RSM00024661,Segen-Kyuel,Russia,RS,,64.0,130.3,208.0,North,subpolar,extended,24661,False,1950.0,2018.0,59,69,0,77.6,1.06,1.19,0.254,1.02
+RSM00025703,Sejmchan,Russia,RS,,62.9167,152.4167,206.0,North,subpolar,extended,25703,False,1950.0,2019.0,70,70,0,92.1,1.14,1.09,0.454,1.94
+RSM00029418,Severnoe,Russia,RS,,56.35,78.35,124.0,North,subpolar,extended,29418,False,1950.0,2018.0,69,75,0,90.8,0.78,1.02,0.356,1.54
+RSM00022768,Shenkursk,Russia,RS,,62.1,42.9,47.0,North,subpolar,extended,22768,False,1950.0,2018.0,61,73,0,80.3,0.78,0.38,0.244,1.07
+RSM00026781,Smolensk,Russia,RS,,54.75,32.0667,239.0,North,temperate,extended,26781,True,1950.0,2018.0,69,69,0,90.8,0.67,0.64,0.364,1.65
+RSM00032477,Sobolevo,Russia,RS,,54.3,155.93,25.0,North,temperate,extended,32477,False,1950.0,2018.0,63,63,0,82.9,1.12,0.58,0.382,1.77
+RSM00022802,Sortavala,Russia,RS,,61.7167,30.7167,17.0,North,subpolar,extended,22802,True,1950.0,2018.0,68,75,0,89.5,0.96,0.58,0.335,1.45
+RSM00031770,Sovetskaja Gavan,Russia,RS,,49.0,140.3,21.0,North,temperate,extended,31770,False,1950.0,2023.0,68,71,0,89.5,0.64,0.73,0.259,1.04
+RSM00025206,Sredhekolymsk,Russia,RS,,67.45,153.72,20.0,North,polar,extended,25206,False,1950.0,2018.0,65,69,0,85.5,1.25,1.32,0.442,1.83
+RSM00029111,Sredny Vasjugan,Russia,RS,,59.2,78.2,68.0,North,subpolar,extended,29111,False,1950.0,2018.0,67,70,0,88.2,1.15,0.6,0.275,1.15
+RSM00026063,St. Petersburg,Russia,RS,,59.9667,30.3,3.0,North,subpolar,extended,26063,True,1950.0,2018.0,69,75,0,90.8,0.76,0.66,0.378,1.62
+RSM00028825,Sterlitamak,Russia,RS,,53.5994,56.0,137.0,North,temperate,extended,28825,False,1950.0,2018.0,67,75,0,88.2,1.1,1.26,0.367,1.75
+RSM00024136,Suhana,Russia,RS,,68.62,118.33,78.0,North,polar,extended,24136,False,1950.0,2018.0,66,73,0,86.8,1.03,0.76,0.475,1.78
+RSM00024738,Suntar,Russia,RS,,62.15,117.65,131.0,North,subpolar,extended,24738,True,1950.0,2018.0,69,73,0,90.8,1.02,1.32,0.42,1.74
+RSM00024790,Susuman,Russia,RS,,62.78,148.17,646.0,North,subpolar,extended,24790,False,1950.0,2023.0,71,70,0,93.4,0.84,0.99,0.462,1.95
+RSM00031538,Sutur,Russia,RS,,50.1,132.1,343.0,North,temperate,extended,31538,False,1950.0,2023.0,71,72,0,93.4,1.06,0.79,0.377,1.58
+RSM00023804,Syktyvkar,Russia,RS,,61.6667,50.8667,116.0,North,subpolar,extended,23804,False,1950.0,2018.0,68,68,0,89.5,0.81,0.39,0.309,1.32
+RSM00034720,Taganrog (Lighthouse),Russia,RS,,47.2,38.95,30.0,North,temperate,extended,34720,False,1950.0,2018.0,68,69,0,89.5,0.89,0.71,0.334,1.4
+RSM00029594,Tajshet,Russia,RS,,55.95,98.0,305.0,North,subpolar,extended,29594,False,1950.0,2018.0,69,73,0,90.8,1.02,0.67,0.366,1.56
+RSM00023552,Tarko-Sale,Russia,RS,,64.92,77.82,26.0,North,subpolar,extended,23552,True,1950.0,2018.0,66,69,0,86.8,1.51,1.13,0.462,2.08
+RSM00029605,Tatarsk,Russia,RS,,55.2,75.97,110.0,North,subpolar,extended,29605,False,1950.0,2018.0,66,74,0,86.8,1.04,0.67,0.353,1.45
+RSM00023256,Tazovskoe,Russia,RS,,67.47,78.73,26.0,North,polar,extended,23256,False,1950.0,2018.0,64,69,0,84.2,1.4,0.73,0.473,2.06
+RSM00022028,Teriberka,Russia,RS,,69.2,35.1,33.0,North,polar,extended,22028,False,1950.0,2025.0,63,74,0,82.9,1.24,0.38,0.272,1.26
+RSM00026094,Tihvin,Russia,RS,,59.7,33.6,61.0,North,subpolar,extended,26094,False,1950.0,2018.0,62,75,0,81.6,0.88,0.57,0.314,1.41
+RSM00028275,Tobolsk,Russia,RS,,58.15,68.25,49.0,North,subpolar,extended,28275,True,1950.0,2018.0,68,74,0,89.5,0.96,0.99,0.225,1.14
+RSM00023662,Tolka,Russia,RS,,63.98,82.08,31.0,North,subpolar,extended,23662,False,1950.0,2018.0,66,68,0,86.8,1.57,0.67,0.319,1.61
+RSM00027051,Tot-Ma,Russia,RS,,59.97,42.75,134.0,North,subpolar,extended,27051,True,1950.0,2018.0,69,70,0,90.8,0.66,0.53,0.358,1.55
+RSM00023711,Troicko-Pecherskoe,Russia,RS,,62.7,56.2,135.0,North,subpolar,extended,23711,True,1950.0,2018.0,69,72,0,90.8,1.29,0.58,0.262,1.15
+RSM00024507,Tura,Russia,RS,,64.2667,100.2331,188.0,North,subpolar,extended,24507,True,1951.0,2018.0,66,71,0,86.8,1.02,0.5,0.275,1.07
+RSM00031026,Uchur,Russia,RS,,58.73,130.62,194.0,North,subpolar,extended,31026,False,1950.0,2018.0,67,73,0,88.2,1.13,0.77,0.307,1.3
+RSM00022408,Ukhta Kalevala,Russia,RS,,65.2,31.17,118.0,North,subpolar,extended,22408,False,1950.0,2018.0,69,75,0,90.8,1.28,0.51,0.284,1.41
+RSM00023405,Ust Tzilma,Russia,RS,,65.4331,52.2667,78.0,North,subpolar,extended,23405,True,1950.0,2018.0,69,74,0,90.8,1.41,0.33,0.286,1.18
+RSM00030635,Ust-Barguzin,Russia,RS,,53.42,109.02,459.0,North,temperate,extended,30635,False,1950.0,2018.0,68,72,0,89.5,0.87,0.4,0.32,1.42
+RSM00032287,Ust-Hairyuzovo,Russia,RS,,57.08,156.7,3.0,North,subpolar,extended,32287,False,1950.0,2018.0,67,68,0,88.2,0.94,0.45,0.341,1.55
+RSM00036229,Ust-Koksa,Russia,RS,,50.28,85.62,977.0,North,temperate,extended,36229,False,1950.0,2018.0,67,75,0,88.2,0.83,0.61,0.37,1.5
+RSM00024966,Ust-Maja,Russia,RS,,60.3831,134.4497,169.0,North,subpolar,extended,24966,True,1951.0,2018.0,64,73,0,84.2,2.18,0.97,0.469,1.49
+RSM00024382,Ust-Moma,Russia,RS,,66.45,143.2297,195.0,North,subpolar,extended,24382,True,1950.0,2018.0,68,73,0,89.5,0.72,0.81,0.627,2.47
+RSM00030385,Ust-Njukzha,Russia,RS,,56.58,121.48,430.0,North,subpolar,extended,30385,False,1950.0,2018.0,69,75,0,90.8,0.68,0.35,0.324,1.42
+RSM00023412,Ust-Usa,Russia,RS,,65.97,56.9194,77.0,North,subpolar,extended,23412,False,1950.0,2018.0,67,72,0,88.2,1.69,0.47,0.325,1.27
+RSM00034321,Valujki,Russia,RS,,50.2,38.1,112.0,North,temperate,extended,34321,False,1950.0,2018.0,69,75,0,90.8,1.02,0.51,0.289,1.3
+RSM00024908,Vanavara,Russia,RS,,60.3331,102.2667,259.0,North,subpolar,extended,24908,True,1950.0,2018.0,69,71,0,90.8,1.39,1.07,0.28,1.32
+RSM00023678,Verhneimbatsk,Russia,RS,,63.15,87.95,46.0,North,subpolar,extended,23678,True,1950.0,2018.0,69,72,0,90.8,0.92,0.29,0.3,1.34
+RSM00024266,Verhojansk,Russia,RS,,67.5667,133.4,136.0,North,polar,extended,24266,True,1954.0,2018.0,64,71,0,84.2,1.16,0.87,0.464,1.62
+RSM00024641,Viljujsk,Russia,RS,,63.7831,121.6167,110.0,North,subpolar,extended,24641,True,1950.0,2018.0,69,72,0,90.8,0.84,0.47,0.382,1.7
+RSM00030054,Vitim,Russia,RS,,59.45,112.5831,186.0,North,subpolar,extended,30054,True,1950.0,2018.0,69,75,0,90.8,1.17,0.91,0.421,1.7
+RSM00020982,Volochanka,Russia,RS,,70.97,94.5,37.0,North,polar,extended,20982,True,1950.0,2017.0,66,66,0,86.8,1.49,0.3,0.349,1.36
+RSM00027037,Vologda,Russia,RS,,59.3167,39.9167,125.0,North,subpolar,extended,27037,True,1950.0,2018.0,69,70,0,90.8,0.8,0.54,0.287,1.18
+RSM00034123,Voronez,Russia,RS,,51.7,39.2167,147.0,North,temperate,extended,34123,True,1950.0,2018.0,69,71,0,90.8,0.82,0.75,0.429,1.89
+RSM00022892,Vyborg,Russia,RS,,60.72,28.8,14.0,North,subpolar,extended,22892,False,1950.0,2018.0,68,75,0,89.5,1.05,0.63,0.289,1.25
+RSM00022837,Vytegra,Russia,RS,,61.0167,36.45,55.0,North,subpolar,extended,22837,True,1950.0,2018.0,69,69,0,90.8,0.86,0.45,0.333,1.53
+RSM00036064,Yajlju,Russia,RS,,51.8,87.6,482.0,North,temperate,extended,36064,False,1950.0,2018.0,65,72,0,85.5,0.81,0.64,0.29,1.32
+RSM00031062,Yugarenok,Russia,RS,,59.77,137.6697,380.0,North,subpolar,extended,31062,False,1954.0,2020.0,61,66,0,80.3,0.87,0.57,0.337,1.23
+RSM00030521,Zhigalovo,Russia,RS,,54.8,105.1667,416.0,North,temperate,extended,30521,False,1950.0,2018.0,69,70,0,90.8,1.08,0.92,0.476,1.97
+RSM00035026,Zilair,Russia,RS,,52.2,57.4,521.0,North,temperate,extended,35026,False,1950.0,2018.0,68,73,0,89.5,0.65,1.13,0.336,1.52
+RSM00025400,Zyrjanka,Russia,RS,,65.73,150.9,41.0,North,subpolar,extended,25400,True,1950.0,2018.0,68,72,0,89.5,0.81,0.6,0.371,1.46
+SPE00119711,A Coruna,Spain,SP,,43.3669,-8.4192,58.0,North,temperate,core,08001,False,1950.0,2025.0,76,63,0,100.0,0.62,0.49,0.278,1.35
+SPE00101043,Alicante,Spain,SP,,38.3725,0.4942,81.0,North,temperate,core,,False,1950.0,2025.0,76,71,0,100.0,1.14,1.14,0.161,0.84
+SPE00119909,Burgos-Villafria,Spain,SP,,42.3558,-3.6325,890.0,North,temperate,core,08075,False,1950.0,2025.0,76,63,0,100.0,0.94,0.91,0.295,1.52
+SPE00120629,Daroca,Spain,SP,,41.1144,-1.4106,779.0,North,temperate,core,,False,1950.0,2025.0,76,74,0,100.0,1.04,0.76,0.268,1.41
+SP000006155,Malaga Aeropuerto,Spain,SP,,36.6667,-4.4881,7.0,North,temperate,core,08482,False,1950.0,2025.0,76,76,0,100.0,1.1,1.15,0.265,1.23
+SPE00120332,Murcia/Alcantarilla,Spain,SP,,37.9578,-1.2294,85.0,North,temperate,core,08429,False,1950.0,2025.0,76,73,0,100.0,0.89,1.08,0.287,1.38
+SP000008202,Salamanca Aeropuerto,Spain,SP,,40.9592,-5.4981,790.0,North,temperate,core,08202,True,1950.0,2025.0,76,76,0,100.0,1.26,1.54,0.155,0.82
+SP000008027,San Sebastian - Igueldo,Spain,SP,,43.3075,-2.0392,251.0,North,temperate,core,08027,True,1950.0,2025.0,76,76,0,100.0,0.71,0.35,0.179,0.93
+SPE00120458,Sta. Cruz De Tenerife,Spain,SP,,28.4631,-16.2553,35.0,North,subtropical,core,60020,False,1950.0,2025.0,76,63,0,100.0,0.81,0.72,0.215,1.09
+SP000008416,Valencia,Spain,SP,,39.4806,0.3664,11.0,North,temperate,core,08285,False,1950.0,2025.0,76,76,0,100.0,0.66,0.7,0.346,1.65
+SV000020107,Barencburg,Svalbard,SV,,78.1,14.3,49.0,North,polar,extended,20107,False,1950.0,2018.0,63,74,0,82.9,2.86,0.66,0.478,2.24
+SW000002361,Harnosand,Sweden,SW,,62.6331,17.9331,15.0,North,subpolar,core,02361,False,1950.0,2025.0,76,76,20,100.0,1.45,0.7,0.218,1.06
+SWE00137910,Hoburg,Sweden,SW,,56.92,18.1664,38.0,North,subpolar,core,,False,1950.0,2025.0,76,76,48,100.0,0.96,0.32,0.357,1.61
+SWE00140714,Jackvik,Sweden,SW,,66.3797,17.0,430.0,North,subpolar,core,,False,1950.0,2025.0,76,75,15,100.0,1.37,1.26,0.42,1.96
+SW000008525,Linkoeping-Malmslaett,Sweden,SW,,58.4,15.5331,93.0,North,subpolar,core,02562,False,1950.0,2025.0,76,72,73,100.0,1.35,0.66,0.161,0.58
+SWE00139842,Ljusnedal,Sweden,SW,,62.55,12.6,585.0,North,subpolar,core,,False,1951.0,2025.0,75,76,12,98.7,1.32,0.93,0.349,1.61
+SWE00140474,Mala,Sweden,SW,,65.19,18.75,320.0,North,subpolar,core,,False,1959.0,2025.0,61,64,15,80.3,1.01,1.15,0.445,1.76
+SWE00140492,Pitea,Sweden,SW,,65.3197,21.49,9.0,North,subpolar,core,,False,1950.0,2025.0,75,75,15,98.7,1.27,0.84,0.344,1.66
+SWE00138216,Prastkulla,Sweden,SW,,57.72,14.99,290.0,North,subpolar,core,,False,1950.0,2025.0,76,76,6,100.0,0.88,1.0,0.309,1.39
+SWE00137724,Ronneby-Bredakra,Sweden,SW,,56.26,15.27,58.0,North,subpolar,core,,False,1953.0,2025.0,73,66,30,96.1,0.95,0.46,0.277,1.07
+SW000002590,Visby_Flygplats,Sweden,SW,,57.66,18.34,42.0,North,subpolar,core,02590,False,1950.0,2025.0,76,74,38,100.0,0.67,0.73,0.188,0.75
+UPM00033377,Lubny,Ukraine,UP,,50.02,33.0,156.0,North,temperate,core,33377,True,1950.0,2025.0,71,70,0,93.4,0.85,0.5,0.355,1.51
+UPM00033317,Shepetivka,Ukraine,UP,,50.17,27.05,277.0,North,temperate,core,33317,True,1950.0,2025.0,71,70,0,93.4,0.8,0.67,0.288,1.4
+UPM00033587,Uman,Ukraine,UP,,48.77,30.23,214.0,North,temperate,core,33587,True,1950.0,2025.0,71,70,0,93.4,0.8,0.36,0.343,1.54
+UK000047811,Armagh,United Kingdom,UK,,54.35,-6.65,62.0,North,temperate,core,,False,1950.0,2025.0,76,75,0,100.0,0.49,0.55,0.189,0.9
+UKE00156852,Durham,United Kingdom,UK,,54.7678,-1.5842,102.0,North,temperate,extended,,False,1950.0,2025.0,69,71,0,90.8,0.59,0.66,0.235,1.16
+UK000003005,Lerwick,United Kingdom,UK,,60.1331,-1.1831,82.0,North,subpolar,core,03005,True,1950.0,2025.0,76,76,23,100.0,0.57,0.28,0.192,0.94
+UK000056225,Oxford,United Kingdom,UK,,51.7667,-1.2667,63.0,North,temperate,core,,False,1950.0,2024.0,75,76,0,98.7,0.52,0.62,0.249,1.16
+UKE00105900,Rothamsted,United Kingdom,UK,,51.8067,0.3581,128.0,North,temperate,core,,False,1950.0,2025.0,75,76,0,98.7,0.63,0.41,0.285,1.34
+UK000003026,Stornoway Airport,United Kingdom,UK,,58.33,-6.32,9.0,North,subpolar,core,03026,True,1950.0,2025.0,76,76,14,100.0,0.63,0.64,0.174,0.88
+UK000070765,Wick,United Kingdom,UK,,58.45,-3.0831,36.0,North,subpolar,core,03075,False,1950.0,2025.0,75,76,0,98.7,0.49,0.2,0.17,0.78
+USW00014929,Aberdeen,United States,US,SD,45.4558,-98.4133,421.5,North,temperate,core,72659,False,1950.0,2025.0,76,76,74,100.0,1.03,1.12,0.195,0.69
+USW00013962,Abilene Rgnl Ap,United States,US,TX,32.4106,-99.6819,544.7,North,subtropical,core,72266,True,1950.0,2025.0,76,76,76,100.0,0.69,0.69,0.154,0.73
+USW00023061,Alamosa-Bergman Fld,United States,US,CO,37.4394,-105.8617,2297.3,North,temperate,core,72462,False,1950.0,2025.0,76,76,76,100.0,0.89,0.76,0.177,0.9
+USW00023050,Albuquerque Intl Ap,United States,US,NM,35.0419,-106.6156,1618.5,North,temperate,core,72365,True,1950.0,2025.0,76,76,75,100.0,1.15,1.33,0.213,1.07
+USW00014737,Allentown Lehigh Vly Intl Ap,United States,US,PA,40.6497,-75.4478,117.3,North,temperate,core,72517,False,1950.0,2025.0,76,76,73,100.0,0.78,1.12,0.202,0.82
+USW00094849,Alpena Co Rgnl Ap,United States,US,MI,45.0717,-83.5644,208.2,North,temperate,core,72639,False,1950.0,2025.0,72,73,68,94.7,1.47,0.94,0.229,1.03
+USW00003820,Augusta Bush Fld Ap,United States,US,GA,33.3653,-81.9636,40.8,North,subtropical,core,72218,False,1950.0,2025.0,76,76,76,100.0,0.87,0.7,0.138,0.77
+USW00013958,Austin-Camp Mabry,United States,US,TX,30.3208,-97.7603,204.2,North,subtropical,core,72254,False,1950.0,2025.0,76,76,76,100.0,0.73,1.02,0.268,1.32
+USW00024130,Baker City Ap,United States,US,OR,44.8431,-117.81,1025.0,North,temperate,core,,False,1950.0,2025.0,76,76,51,100.0,1.22,0.99,0.082,0.19
+USW00023155,Bakersfield Ap,United States,US,CA,35.4342,-119.0553,149.4,North,temperate,core,72384,False,1950.0,2025.0,76,76,75,100.0,1.42,1.62,0.163,0.41
+USW00027502,Barrow Ap,United States,US,AK,71.2869,-156.7394,8.2,North,polar,core,70026,True,1950.0,2025.0,76,76,64,100.0,1.09,0.96,0.649,3.1
+USW00013970,Baton Rouge Metro Ap,United States,US,LA,30.5378,-91.1469,20.4,North,subtropical,core,72232,False,1950.0,2025.0,76,76,54,100.0,0.78,0.57,0.155,0.79
+USW00026615,Bethel Ap,United States,US,AK,60.785,-161.8294,32.6,North,subpolar,core,70219,True,1950.0,2025.0,76,75,68,100.0,1.71,0.95,0.353,1.76
+USW00026415,Big Delta Ap,United States,US,AK,63.9931,-145.7214,388.0,North,subpolar,core,70267,False,1950.0,2025.0,72,70,43,94.7,1.49,0.91,0.312,1.39
+USW00024033,Billings Intl Ap,United States,US,MT,45.8072,-108.5461,1094.2,North,temperate,core,72677,False,1950.0,2025.0,76,76,76,100.0,1.2,0.46,0.187,0.94
+USW00024011,Bismarck,United States,US,ND,46.7708,-100.7606,534.9,North,temperate,core,72764,True,1950.0,2025.0,76,76,76,100.0,1.34,0.8,0.273,1.29
+USC00420788,Bluff,United States,US,UT,37.2825,-109.5575,1316.4,North,temperate,core,,False,1950.0,2025.0,72,75,62,94.7,1.39,1.38,0.196,1.26
+USW00024131,Boise Air Terminal,United States,US,ID,43.5669,-116.2406,860.5,North,temperate,core,72681,True,1950.0,2025.0,76,76,76,100.0,1.4,1.49,0.289,1.39
+USC00320941,Bottineau,United States,US,ND,48.8217,-100.4528,493.5,North,temperate,core,,False,1950.0,2025.0,74,76,58,97.4,0.95,1.23,0.223,1.11
+USC00050848,Boulder,United States,US,CO,39.9928,-105.2669,1673.0,North,temperate,core,,False,1950.0,2025.0,70,73,68,92.1,0.81,0.79,-0.022,-0.06
+USW00012919,Brownsville,United States,US,TX,25.9161,-97.4189,26.8,North,subtropical,core,72250,False,1950.0,2025.0,76,76,54,100.0,0.76,0.61,0.241,1.15
+USW00014733,Buffalo,United States,US,NY,42.9489,-78.7367,240.8,North,temperate,core,72528,False,1950.0,2025.0,76,76,76,100.0,1.0,0.61,0.191,0.93
+USW00014742,Burlington Intl Ap,United States,US,VT,44.4683,-73.15,101.2,North,temperate,core,72617,True,1950.0,2025.0,76,76,76,100.0,1.67,1.05,0.388,1.83
+USC00041424,Campo,United States,US,CA,32.6264,-116.47,801.6,North,subtropical,core,,False,1951.0,2025.0,69,72,57,90.8,0.66,1.2,0.202,0.89
+USC00281351,Cape May 2 Nw,United States,US,NJ,38.9533,-74.9361,6.1,North,temperate,core,,False,1953.0,2025.0,70,71,60,92.1,0.91,0.58,0.186,0.85
+USW00014607,Caribou Wfo,United States,US,ME,46.8706,-68.0172,188.7,North,temperate,core,72712,True,1950.0,2025.0,76,76,76,100.0,0.66,0.5,0.228,1.17
+USC00321435,Cavalier 7Nw,United States,US,ND,48.8625,-97.7014,274.0,North,temperate,core,,False,1950.0,2025.0,69,70,65,90.8,1.0,1.03,0.015,-0.03
+USW00013866,Charleston - Yeager Ap,United States,US,WV,38.3794,-81.5911,278.0,North,temperate,core,72414,False,1950.0,2025.0,76,76,76,100.0,1.07,0.4,0.165,0.79
+USW00013882,Chattanooga Ap,United States,US,TN,35.0336,-85.2003,203.9,North,temperate,core,72324,True,1950.0,2025.0,76,76,68,100.0,1.27,0.51,0.305,1.51
+USC00451395,Chewelah,United States,US,WA,48.2733,-117.7411,501.1,North,temperate,extended,,False,1950.0,2024.0,70,49,44,92.1,1.53,1.32,0.191,0.9
+USW00024018,Cheyenne,United States,US,WY,41.1519,-104.8061,1887.6,North,temperate,core,72564,False,1950.0,2025.0,76,76,76,100.0,0.63,0.61,0.18,0.76
+USW00023007,Childress Muni Ap,United States,US,TX,34.4275,-100.2839,594.1,North,subtropical,core,72366,False,1950.0,2025.0,76,76,58,100.0,0.77,0.81,0.172,0.78
+USC00411715,Chisos Basin,United States,US,TX,29.2703,-103.3003,1615.4,North,subtropical,core,,False,1950.0,2025.0,70,75,70,92.1,1.01,1.32,0.031,0.33
+USW00014820,Cleveland,United States,US,OH,41.4133,-81.86,262.1,North,temperate,core,72524,False,1950.0,2025.0,76,76,76,100.0,1.53,0.63,0.235,1.05
+USW00025624,Cold Bay Ap,United States,US,AK,55.2206,-162.7322,21.9,North,subpolar,core,70316,True,1951.0,2025.0,73,74,63,96.1,1.52,0.46,0.217,0.92
+USW00093037,Colorado Springs Muni Ap,United States,US,CO,38.8094,-104.6886,1884.3,North,temperate,core,72466,False,1950.0,2025.0,76,76,75,100.0,0.74,1.29,0.221,0.91
+USW00012947,Cotulla La Salle Co Ap,United States,US,TX,28.4586,-99.2228,143.9,North,subtropical,extended,,False,1950.0,2025.0,47,47,24,61.8,0.98,0.79,0.284,1.27
+USW00024137,Cut Bank Ap,United States,US,MT,48.6036,-112.3767,1172.0,North,temperate,core,72769,False,1950.0,2025.0,76,76,71,100.0,1.31,1.01,0.185,0.96
+USW00014933,Des Moines Intl Ap,United States,US,IA,41.5339,-93.6531,286.2,North,temperate,core,72546,True,1950.0,2025.0,76,76,76,100.0,0.76,0.65,0.268,1.19
+USW00024012,Dickinson Theodore Roosevelt R,United States,US,ND,46.7997,-102.7972,787.3,North,temperate,core,72763,False,1950.0,2025.0,75,74,51,98.7,1.53,1.27,0.142,0.69
+USW00013985,Dodge City,United States,US,KS,37.7608,-99.9689,814.1,North,temperate,core,72451,True,1950.0,2025.0,76,76,76,100.0,0.66,0.85,0.143,0.57
+USW00014913,Duluth,United States,US,MN,46.8369,-92.2097,470.0,North,temperate,core,72745,False,1950.0,2025.0,76,76,75,100.0,0.91,0.82,0.282,1.4
+USW00013782,Dwtn Charleston,United States,US,SC,32.775,-79.9239,3.0,North,subtropical,core,72208,True,1950.0,2025.0,76,76,30,100.0,0.79,1.36,0.182,0.89
+USC00502607,Eagle,United States,US,AK,64.7856,-141.2036,259.1,North,subpolar,core,,False,1951.0,2025.0,62,66,53,81.6,1.21,1.36,0.341,1.47
+USW00023044,El Paso Intl Ap,United States,US,TX,31.8122,-106.3775,1202.1,North,subtropical,core,72270,True,1950.0,2025.0,76,76,65,100.0,0.97,1.42,0.31,1.53
+USW00023154,Ely Ap,United States,US,NV,39.2953,-114.8467,1905.0,North,temperate,core,72486,True,1950.0,2025.0,76,76,66,100.0,0.78,1.2,0.177,0.85
+USW00024221,Eugene-Mahlon Sweet Fld,United States,US,OR,44.1331,-123.2156,109.1,North,temperate,core,72693,False,1950.0,2025.0,76,76,48,100.0,0.96,0.55,0.111,0.39
+USW00024213,Eureka Wfo Woodley Is,United States,US,CA,40.8097,-124.1603,6.1,North,temperate,core,72594,True,1950.0,2025.0,76,76,76,100.0,1.06,1.06,0.096,0.5
+USW00093817,Evansville Rgnl Ap,United States,US,IN,38.0503,-87.5147,122.5,North,temperate,core,72432,True,1950.0,2025.0,76,76,76,100.0,0.88,1.16,0.186,0.83
+USW00026411,Fairbanks Intl Ap,United States,US,AK,64.8031,-147.8761,131.1,North,subpolar,core,70261,True,1950.0,2025.0,76,76,76,100.0,1.29,1.04,0.309,1.38
+USW00003103,Flagstaff Ap,United States,US,AZ,35.1442,-111.6664,2133.3,North,temperate,core,72375,False,1950.0,2025.0,76,76,59,100.0,0.73,0.82,0.196,0.96
+USW00014826,Flint Fcwos,United States,US,MI,42.9669,-83.75,234.7,North,temperate,core,72637,False,1950.0,2025.0,76,76,76,100.0,0.68,1.26,0.226,1.08
+USC00452914,Forks 1 E,United States,US,WA,47.9558,-124.3539,113.4,North,temperate,core,,False,1950.0,2025.0,75,75,57,98.7,0.64,0.94,0.147,0.5
+USW00093193,Fresno Yosemite Intl,United States,US,CA,36.78,-119.7203,101.8,North,temperate,core,72389,True,1950.0,2025.0,76,76,75,100.0,0.86,1.24,0.375,1.7
+USC00243110,Ft Assiniboine,United States,US,MT,48.4983,-109.8014,815.3,North,temperate,core,,False,1950.0,2025.0,73,73,44,96.1,1.24,1.78,0.14,0.52
+USW00012835,Ft Myers Page Fld Ap,United States,US,FL,26.585,-81.8614,4.0,North,subtropical,core,,False,1950.0,2025.0,76,76,47,100.0,0.84,0.98,0.246,1.02
+USW00013964,Ft Smith Rgnl Ap,United States,US,AR,35.3333,-94.3653,136.6,North,temperate,core,72344,True,1950.0,2025.0,76,76,71,100.0,0.85,0.9,0.21,1.16
+USW00014827,Ft Wayne Intl Ap,United States,US,IN,40.9725,-85.2064,242.9,North,temperate,core,72533,False,1950.0,2025.0,76,76,76,100.0,0.81,0.7,0.185,0.81
+USW00014842,General Wayne A Downing Intl A,United States,US,IL,40.6675,-89.6842,199.6,North,temperate,core,72532,True,1950.0,2025.0,76,76,74,100.0,1.15,0.53,0.276,1.33
+USC00023393,Gila Bend 2Se,United States,US,AZ,32.9381,-112.6811,242.0,North,subtropical,extended,,False,1950.0,2025.0,62,66,65,81.6,1.16,1.23,0.246,1.14
+USW00094008,Glasgow,United States,US,MT,48.2064,-106.6247,726.6,North,temperate,core,72768,True,1950.0,2025.0,76,76,76,100.0,1.15,0.83,0.241,1.0
+USW00023066,Grand Junction Walker Fld,United States,US,CO,39.1344,-108.5408,1470.4,North,temperate,core,72476,True,1950.0,2025.0,76,76,76,100.0,1.13,1.23,0.117,0.59
+USW00013723,Greensboro Ap,United States,US,NC,36.0969,-79.9431,274.9,North,temperate,core,72317,False,1950.0,2025.0,76,76,76,100.0,0.63,0.58,0.225,1.02
+USW00013978,Greenwood Leflore Ap,United States,US,MS,33.4961,-90.0894,42.7,North,subtropical,core,74758,False,1950.0,2025.0,75,74,49,98.7,1.04,0.99,0.119,0.61
+USW00026425,Gulkana Ap,United States,US,AK,62.1592,-145.4589,481.0,North,subpolar,core,70271,False,1950.0,2024.0,73,74,48,96.1,1.3,0.88,0.255,1.11
+USW00024144,Helena Ap Asos,United States,US,MT,46.6044,-111.9892,1178.1,North,temperate,core,72772,True,1950.0,2025.0,76,76,67,100.0,1.26,1.0,0.342,1.48
+USW00021504,Hilo Intl Ap 87,United States,US,HI,19.7192,-155.0489,8.8,North,tropical,core,91285,True,1950.0,2025.0,76,76,48,100.0,0.68,0.72,0.16,0.54
+USW00025507,Homer Ap,United States,US,AK,59.6419,-151.4911,19.2,North,subpolar,core,70341,True,1950.0,2025.0,76,74,48,100.0,1.43,1.12,0.374,1.65
+USW00022521,Honolulu Intl Ap,United States,US,HI,21.3239,-157.9394,1.8,North,tropical,core,91182,False,1950.0,2025.0,76,76,48,100.0,0.57,1.11,0.198,0.82
+USW00014936,Huron Rgnl Ap,United States,US,SD,44.3792,-98.2228,390.8,North,temperate,core,72654,True,1950.0,2025.0,76,76,76,100.0,0.94,0.84,0.21,0.98
+USW00025506,Iliamna Ap,United States,US,AK,59.7492,-154.9089,46.3,North,subpolar,core,70340,False,1950.0,2024.0,68,67,41,89.5,1.51,0.86,0.326,1.4
+USW00014918,Intl Falls Intl Ap,United States,US,MN,48.5594,-93.3956,352.7,North,temperate,core,72747,False,1950.0,2025.0,76,76,75,100.0,0.88,0.71,0.216,1.0
+USC00204090,Iron Mtn-Kingsford Wwtp,United States,US,MI,45.7858,-88.0842,326.4,North,temperate,core,,False,1950.0,2025.0,76,76,71,100.0,1.02,1.26,0.127,0.67
+USW00025309,Juneau Ap,United States,US,AK,58.3539,-134.5561,5.8,North,subpolar,core,70381,False,1950.0,2025.0,76,76,73,100.0,1.35,0.88,0.263,1.28
+USC00244558,Kalispell Glacier Ap,United States,US,MT,48.3042,-114.2642,903.1,North,temperate,core,72779,False,1950.0,2025.0,76,76,70,100.0,0.59,0.9,0.163,0.62
+USC00424508,Kanab,United States,US,UT,37.0286,-112.5361,1493.5,North,temperate,core,,False,1950.0,2025.0,75,76,71,98.7,1.32,0.78,0.179,0.83
+USW00026523,Kenai Ap,United States,US,AK,60.5792,-151.2414,30.2,North,subpolar,core,70259,False,1950.0,2025.0,76,76,49,100.0,1.33,1.42,0.337,1.62
+USW00025325,Ketchikan Ap,United States,US,AK,55.3586,-131.7219,25.6,North,subpolar,core,70395,False,1950.0,2025.0,67,66,11,88.2,1.1,1.24,0.028,0.1
+USW00025503,King Salmon,United States,US,AK,58.6794,-156.6294,43.9,North,subpolar,core,70326,True,1950.0,2025.0,76,76,69,100.0,1.93,0.58,0.389,1.82
+USW00026616,Kotzebue Ap,United States,US,AK,66.8856,-162.6067,3.4,North,polar,core,70133,True,1950.0,2025.0,75,76,68,98.7,1.31,0.54,0.335,1.7
+USW00024021,Lander Ap,United States,US,WY,42.8153,-108.7261,1698.3,North,temperate,core,72576,True,1950.0,2025.0,75,76,65,98.7,0.72,0.55,0.151,0.75
+USW00093820,Lexington Bluegrass Ap,United States,US,KY,38.0339,-84.6114,293.2,North,temperate,core,72422,True,1950.0,2025.0,76,76,76,100.0,0.89,0.41,0.175,0.81
+USW00022536,Lihue Wso Ap 1020.1,United States,US,HI,21.9806,-159.3386,32.0,North,tropical,core,91165,True,1950.0,2025.0,76,76,55,100.0,0.45,1.14,0.138,0.52
+USW00014837,Madison Dane Co Rgnl Ap,United States,US,WI,43.1406,-89.3453,261.8,North,temperate,core,72641,False,1950.0,2025.0,76,76,75,100.0,1.16,0.84,0.237,1.14
+USW00023169,Mccarran Intl Ap,United States,US,NV,36.0719,-115.1633,662.9,North,temperate,core,72386,True,1950.0,2025.0,76,76,76,100.0,0.78,1.5,0.475,2.21
+USW00026510,Mcgrath Ap,United States,US,AK,62.9575,-155.61,100.9,North,subpolar,core,70231,True,1950.0,2024.0,74,65,69,97.4,1.3,0.77,0.422,1.93
+USW00024225,Medford Intl Ap,United States,US,OR,42.375,-122.8769,400.2,North,temperate,core,72597,False,1950.0,2025.0,76,76,68,100.0,0.77,1.3,0.306,1.45
+USC00085612,Melbourne Wfo,United States,US,FL,28.1136,-80.6539,10.7,North,subtropical,core,,False,1950.0,2025.0,71,72,57,93.4,0.89,1.28,0.133,0.54
+USW00013893,Memphis Intl Ap,United States,US,TN,35.0564,-89.9864,76.5,North,temperate,core,72334,False,1950.0,2025.0,76,76,67,100.0,0.83,0.7,0.232,1.05
+USW00013865,Meridian Key Fld,United States,US,MS,32.3347,-88.7508,88.1,North,subtropical,core,72234,True,1950.0,2025.0,76,76,63,100.0,1.32,0.78,0.124,0.59
+USW00012839,Miami Intl Ap,United States,US,FL,25.7881,-80.3169,1.5,North,subtropical,core,72202,False,1950.0,2025.0,76,76,53,100.0,0.6,1.41,0.273,1.2
+USW00023023,Midland Odessa,United States,US,TX,31.9433,-102.1892,902.8,North,subtropical,core,72265,False,1950.0,2025.0,76,76,76,100.0,0.96,1.22,0.207,1.04
+USW00024037,Miles City Ap,United States,US,MT,46.4264,-105.8833,800.1,North,temperate,core,74230,False,1950.0,2025.0,76,76,50,100.0,1.11,0.72,0.152,0.79
+USW00014922,Minneapolis-St Paul Intl Ap,United States,US,MN,44.8853,-93.2314,254.5,North,temperate,core,72658,True,1950.0,2025.0,76,76,72,100.0,1.18,0.74,0.32,1.51
+USW00024153,Missoula Intl Ap,United States,US,MT,46.9208,-114.0939,973.8,North,temperate,core,72773,False,1950.0,2025.0,76,76,76,100.0,0.5,0.9,0.253,1.03
+USW00014923,Moline Quad City Intl Ap,United States,US,IL,41.4481,-90.5236,175.6,North,temperate,core,72544,False,1950.0,2025.0,76,76,75,100.0,0.8,0.48,0.228,1.05
+USW00014755,Mt Washington,United States,US,NH,44.2703,-71.3033,1911.7,North,temperate,core,72613,True,1950.0,2025.0,76,76,76,100.0,0.74,0.35,0.191,1.01
+USW00014840,Muskegon Co Ap,United States,US,MI,43.1711,-86.2369,190.2,North,temperate,core,72636,False,1950.0,2025.0,76,76,73,100.0,0.75,0.44,0.244,1.18
+USW00024023,N Platte Rgnl Ap,United States,US,NE,41.1219,-100.6689,841.9,North,temperate,core,72562,True,1950.0,2025.0,76,76,76,100.0,0.83,0.73,0.203,0.93
+USW00023179,Needles Ap,United States,US,CA,34.7678,-114.6183,270.7,North,subtropical,core,,False,1950.0,2025.0,74,74,49,97.4,0.63,0.74,0.334,1.66
+USW00012916,New Orleans Ap,United States,US,LA,29.9975,-90.2778,-0.9,North,subtropical,core,72231,True,1950.0,2025.0,76,76,54,100.0,1.35,1.0,0.309,1.42
+USW00026617,Nome Ap,United States,US,AK,64.5111,-165.44,5.5,North,subpolar,core,70200,True,1950.0,2025.0,76,76,68,100.0,1.93,0.79,0.289,1.46
+USW00014941,Norfolk Karl Stefan Mem Ap,United States,US,NE,41.98,-97.4336,476.1,North,temperate,core,72556,True,1950.0,2025.0,76,76,76,100.0,0.8,0.76,0.238,0.99
+USW00026412,Northway Ap,United States,US,AK,62.9614,-141.9383,523.0,North,subpolar,core,70291,False,1950.0,2024.0,74,64,59,97.4,1.02,0.7,0.39,1.67
+USW00094728,Ny City Cntrl Park,United States,US,NY,40.7789,-73.9692,42.7,North,temperate,core,72506,False,1950.0,2025.0,76,76,70,100.0,0.54,1.03,0.172,0.75
+USW00013967,Oklahoma Cy Will Rogers World,United States,US,OK,35.3883,-97.6003,389.8,North,temperate,core,72353,True,1950.0,2025.0,76,76,76,100.0,0.71,1.12,0.158,0.79
+USW00024227,Olympia Ap,United States,US,WA,46.9736,-122.905,61.0,North,temperate,core,72792,True,1950.0,2025.0,76,76,56,100.0,0.66,0.63,0.133,0.54
+USW00024155,Pendleton,United States,US,OR,45.6906,-118.8531,481.6,North,temperate,core,72688,True,1950.0,2025.0,76,76,73,100.0,1.31,1.03,0.054,0.07
+USW00024025,Pierre Rgnl Ap,United States,US,SD,44.3819,-100.2864,524.0,North,temperate,core,72656,False,1950.0,2025.0,76,76,65,100.0,1.32,0.9,0.167,0.74
+USW00094823,Pittsburgh Asos,United States,US,PA,40.4847,-80.2144,341.1,North,temperate,core,72520,True,1950.0,2025.0,76,76,76,100.0,1.24,0.8,0.217,1.01
+USW00024156,Pocatello Rgnl Ap,United States,US,ID,42.9197,-112.5722,1356.7,North,temperate,core,72578,True,1950.0,2025.0,76,76,76,100.0,0.88,1.33,0.081,0.34
+USW00013969,Ponca City Muni Ap,United States,US,OK,36.7369,-97.1022,304.2,North,temperate,core,72453,False,1950.0,2025.0,76,76,50,100.0,0.98,0.72,0.185,1.04
+USW00012917,Port Arthur Se Tx Rgnl Ap,United States,US,TX,29.9519,-94.0261,4.0,North,subtropical,core,72241,False,1950.0,2025.0,76,76,46,100.0,0.65,0.8,0.18,0.88
+USW00014765,Providence,United States,US,RI,41.7225,-71.4325,15.5,North,temperate,core,72507,False,1950.0,2025.0,76,76,73,100.0,0.75,0.52,0.236,1.15
+USW00013722,Raleigh Ap,United States,US,NC,35.8922,-78.7819,120.4,North,temperate,core,72306,True,1950.0,2025.0,76,76,76,100.0,1.14,0.67,0.297,1.33
+USW00024090,Rapid City Rgnl Ap,United States,US,SD,44.0458,-103.0545,963.8,North,temperate,core,72662,False,1950.0,2025.0,76,76,61,100.0,1.07,0.83,0.077,0.32
+USW00024216,Red Bluff Muni Ap,United States,US,CA,40.1519,-122.2547,107.9,North,temperate,core,72591,False,1950.0,2025.0,71,73,42,93.4,1.01,1.41,0.134,0.45
+USW00014925,Rochester Intl Ap,United States,US,MN,43.9039,-92.4919,398.1,North,temperate,core,72644,False,1950.0,2025.0,76,76,76,100.0,1.1,0.74,0.193,0.99
+USW00023232,Sacramento Ap Asos,United States,US,CA,38.5067,-121.4961,5.8,North,temperate,core,72483,False,1950.0,2025.0,76,76,47,100.0,0.72,1.03,0.162,0.71
+USC00027435,Saint Johns,United States,US,AZ,34.5181,-109.4011,1764.8,North,subtropical,extended,,False,1950.0,2025.0,66,70,55,86.8,0.55,1.42,0.209,1.05
+USW00025713,Saint Paul Is Ap,United States,US,AK,57.155,-170.2228,7.9,North,subpolar,core,70308,True,1950.0,2025.0,75,75,66,98.7,1.9,0.71,0.222,1.07
+USW00024127,Salt Lake City Intl Ap,United States,US,UT,40.7706,-111.965,1288.4,North,temperate,core,72572,False,1950.0,2025.0,76,76,76,100.0,1.17,1.14,0.355,1.54
+USW00012921,San Antonio Intl Ap,United States,US,TX,29.5442,-98.4839,243.5,North,subtropical,core,72253,True,1950.0,2025.0,76,76,72,100.0,0.7,0.6,0.222,1.05
+USW00023188,San Diego Intl Ap,United States,US,CA,32.7336,-117.1831,4.6,North,subtropical,core,72290,True,1950.0,2025.0,76,76,48,100.0,1.39,1.09,0.103,0.35
+USW00023273,Santa Maria Public Ap,United States,US,CA,34.8942,-120.4522,74.1,North,subtropical,core,72394,False,1950.0,2025.0,76,76,46,100.0,1.06,0.79,0.18,0.96
+USW00014847,Sault Ste Marie Sanderson Fld,United States,US,MI,46.48,-84.3581,219.8,North,temperate,core,72734,False,1950.0,2025.0,76,76,73,100.0,1.26,1.17,0.316,1.69
+USW00003822,Savannah Intl Ap,United States,US,GA,32.1314,-81.2022,8.8,North,subtropical,core,72207,False,1950.0,2025.0,76,76,76,100.0,0.98,0.89,0.201,0.9
+USW00026438,Seward Ap,United States,US,AK,60.1292,-149.4186,4.3,North,subpolar,core,70277,False,1950.0,2025.0,75,74,50,98.7,1.02,1.17,0.14,0.7
+USW00024029,Sheridan Ap,United States,US,WY,44.7603,-106.9742,1210.4,North,temperate,core,72666,True,1950.0,2025.0,76,76,49,100.0,1.04,1.02,0.133,0.69
+USW00013957,Shreveport,United States,US,LA,32.4508,-93.8414,118.0,North,subtropical,core,72248,True,1950.0,2025.0,76,76,76,100.0,0.74,0.89,0.189,0.99
+USW00025333,Sitka Ap,United States,US,AK,57.0475,-135.3669,6.1,North,subpolar,core,70371,False,1950.0,2025.0,76,74,47,100.0,0.8,0.49,0.19,0.78
+USW00014926,St Cloud Rgnl Ap,United States,US,MN,45.5442,-94.0517,310.3,North,temperate,core,72655,False,1950.0,2025.0,76,76,74,100.0,1.13,1.02,0.254,1.24
+USW00013994,St Louis Lambert Intl Ap,United States,US,MO,38.7525,-90.3733,161.8,North,temperate,core,72434,False,1950.0,2025.0,76,76,76,100.0,1.24,1.1,0.31,1.42
+USC00458059,Stehekin 4 Nw,United States,US,WA,48.3508,-120.7264,383.1,North,temperate,core,,False,1950.0,2025.0,69,71,69,90.8,0.65,0.94,0.165,0.68
+USW00014771,Syracuse Hancock Intl Ap,United States,US,NY,43.1111,-76.1039,125.0,North,temperate,core,72519,True,1950.0,2025.0,76,76,76,100.0,0.9,0.5,0.176,0.95
+USW00093805,Tallahassee,United States,US,FL,30.3975,-84.3289,53.9,North,subtropical,core,72214,False,1950.0,2025.0,76,76,46,100.0,0.94,1.76,0.182,0.94
+USW00012842,Tampa Intl Ap,United States,US,FL,27.9633,-82.54,1.8,North,subtropical,core,72211,True,1950.0,2025.0,76,76,76,100.0,0.92,1.13,0.309,1.36
+USW00026529,Tanana Ap,United States,US,AK,65.173,-152.1067,68.6,North,subpolar,extended,70178,False,1951.0,2023.0,69,61,59,90.8,1.22,0.58,0.31,1.47
+USW00023160,Tucson Intl Ap,United States,US,AZ,32.1317,-110.9564,777.5,North,subtropical,core,72274,False,1950.0,2025.0,76,76,74,100.0,1.01,1.57,0.348,1.62
+USC00299156,Tucumcari 4 Ne,United States,US,NM,35.2006,-103.6867,1245.4,North,temperate,core,,False,1950.0,2025.0,76,76,53,100.0,1.18,1.4,0.122,0.53
+USW00013968,Tulsa Intl Ap,United States,US,OK,36.1986,-95.8783,194.8,North,temperate,core,72356,False,1950.0,2025.0,76,76,76,100.0,0.69,0.84,0.172,0.75
+USW00013743,Washington Reagan Natl Ap,United States,US,VA,38.8472,-77.0344,4.0,North,temperate,core,72405,True,1950.0,2025.0,76,76,75,100.0,0.78,0.92,0.249,0.97
+USW00013748,Wilmington Intl Ap,United States,US,NC,34.2667,-77.9,7.0,North,subtropical,core,72302,False,1950.0,2025.0,76,76,76,100.0,0.85,0.42,0.15,0.64
+USW00024128,Winnemucca Ap,United States,US,NV,40.9017,-117.8081,1310.6,North,temperate,core,72583,True,1950.0,2025.0,76,76,69,100.0,1.0,1.04,0.194,0.68
+USW00025339,Yakutat Ap,United States,US,AK,59.5122,-139.6711,12.5,North,subpolar,core,70361,True,1950.0,2025.0,76,76,68,100.0,1.94,1.07,0.296,1.34
+UZM00038413,Tamdy,Uzbekistan,UZ,,41.7331,64.6167,237.0,North,temperate,extended,38413,True,1950.0,2025.0,67,56,0,88.2,0.94,1.56,0.406,1.6
+UZM00038457,Tashkent,Uzbekistan,UZ,,41.27,69.2694,477.0,North,temperate,extended,38457,True,1950.0,2017.0,66,57,0,86.8,0.57,0.45,0.428,1.77

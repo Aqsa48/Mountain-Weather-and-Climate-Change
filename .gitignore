@@ -1,0 +1,7 @@
+.venv/
+data/raw/
+output/daily_observations.csv.gz
+build.log
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

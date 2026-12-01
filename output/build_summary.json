@@ -1,0 +1,13 @@
+{
+  "built_on": "2026-12-01",
+  "period": "1950-2025",
+  "stations": 483,
+  "countries": 27,
+  "stations_by_tier": {
+    "core": 264,
+    "extended": 219
+  },
+  "daily_rows": 13231883,
+  "median_warming_c_per_decade": 0.275,
+  "share_stations_significant_warming": 0.9730848861283644
+}
