@@ -6,7 +6,10 @@
 > 20th century, and how Alpine climate may change further in the 21st century as greenhouse gases keep rising.
 > **ClimateShift-75** asks the same question worldwide with open, quality-controlled station data. That includes
 > 47 mountain and high-plateau stations above 800 m, such as Embrun and Salzburg in and around the Alps, Feldberg
-> (Black Forest), Mount Washington and the Rockies. A dedicated, denser Alps edition is planned next.
+> (Black Forest), Mount Washington and the Rockies.
+>
+> 🏔️ **New: [ClimateShift-Alps](alps/README.md)**, the dedicated Alps edition: 219 stations from the national weather
+> services of Austria, Switzerland, France and Germany, 116 long snow-depth series and 44 Swiss glaciers.
 
 ![cover](output/figures/cover_warming_stripes.png)
 

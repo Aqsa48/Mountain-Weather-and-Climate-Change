@@ -1,0 +1,18 @@
+{
+  "built_on": "2026-12-01",
+  "period": "1950-2025",
+  "stations": 219,
+  "climate_series": 173,
+  "snow_series": 116,
+  "by_country": {
+    "Austria": 96,
+    "Switzerland": 67,
+    "France": 46,
+    "Germany": 9,
+    "Slovenia": 1
+  },
+  "median_warming_c_per_decade": 0.366,
+  "median_snow_cover_days_trend_per_decade": -5.0,
+  "glaciers": 44,
+  "glacier_years": 1297
+}

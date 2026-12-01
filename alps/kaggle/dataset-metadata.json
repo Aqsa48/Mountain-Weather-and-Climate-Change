@@ -1,0 +1,19 @@
+{
+  "title": "ClimateShift-Alps: Snow, Weather & Glaciers",
+  "subtitle": "219 Alpine stations 1950-2025: daily weather, 116 snow series, 44 glaciers",
+  "id": "YOUR_KAGGLE_USERNAME/climateshift-alps-snow-weather-glaciers",
+  "licenses": [{"name": "CC-BY-NC-4.0"}],
+  "keywords": ["climate change", "weather", "earth and nature", "environment", "time series analysis", "europe"],
+  "resources": [
+    {"path": "stations.csv", "description": "One row per station: location, elevation band, source, which series passed QC, warming and snow trends."},
+    {"path": "daily_observations.csv.gz", "description": "Daily max/min/mean temperature, precipitation, snow depth and fresh snow, 1950-2025 (CSV)."},
+    {"path": "daily_observations.parquet", "description": "Same as daily_observations.csv.gz in Parquet format."},
+    {"path": "monthly_station_climate.csv", "description": "Monthly means/totals per station with temperature anomaly vs 1961-1990."},
+    {"path": "annual_climate_indices.csv", "description": "Yearly ETCCDI-style heat, cold, rain and drought indices per temperature station."},
+    {"path": "snow_seasons.csv", "description": "One row per station and winter (Sep-Aug): snow-cover days, days >=30 cm, max/mean depth, season start/end, fresh snow."},
+    {"path": "station_trends.csv", "description": "Theil-Sen trend per decade, Mann-Kendall significance and 1951-1980 vs 1996-2025 change for climate and snow indicators."},
+    {"path": "glacier_mass_balance.csv", "description": "Annual/winter/summer mass balance of 44 Swiss glaciers (GLAMOS release 2026), 1885-2026."},
+    {"path": "global_context_monthly.csv", "description": "Monthly global temperature anomaly (GISTEMP), Mauna Loa CO2 and ENSO index."},
+    {"path": "global_context_annual.csv", "description": "Annual global temperature anomaly, CO2, ENSO index and phase."}
+  ]
+}

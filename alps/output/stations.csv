@@ -1,0 +1,220 @@
+station_id,name,country,source,latitude,longitude,elevation_m,elevation_band,region,has_climate_series,has_snow_series,homogenized_temperature,first_complete_year,last_complete_year,years_complete_temp,years_complete_prcp,snow_seasons_complete,last_snow_season,max_step_detrended_tavg_c,max_step_dtr_c,warming_c_per_decade,warming_1951_1980_to_1996_2025_c,snow_cover_days_trend_per_decade,snow_cover_days_change_1951_1980_to_1996_2025
+AT-165,Abtenau,Austria,GeoSphere Austria,47.56667,13.34333,709.0,low (<800 m),Alps,True,True,False,1964.0,2025.0,54,54,54,2025.0,0.46,0.58,0.483,1.92,-10.2,-40.9
+AT-2,Aigen im Ennstal,Austria,GeoSphere Austria,47.53278,14.13826,641.0,low (<800 m),Alps,True,True,False,1963.0,2025.0,63,63,62,2025.0,0.45,0.71,0.463,1.74,-6.58,-20.9
+AT-4,Amstetten,Austria,GeoSphere Austria,48.10889,14.895,266.0,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,72,71,37,1988.0,0.72,0.7,0.382,1.77,,
+AT-170,Aspang,Austria,GeoSphere Austria,47.575,16.10139,454.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,76,76,62,2013.0,0.63,1.54,0.375,1.73,,
+AT-6,Bad Bleiberg,Austria,GeoSphere Austria,46.62528,13.68444,908.7,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,70,71,74,2025.0,0.89,1.75,0.341,1.61,-4.75,-28.1
+AT-7,Bad Gastein,Austria,GeoSphere Austria,47.11056,13.13336,1092.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,75,75,68,2019.0,1.04,0.44,0.189,0.9,,
+AT-8,Bad Gleichenberg,Austria,GeoSphere Austria,46.87222,15.90361,269.0,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,71,71,61,2017.0,0.81,0.74,0.356,1.71,,
+AT-132,Bad Ischl,Austria,GeoSphere Austria,47.70619,13.64714,506.7,low (<800 m),Alps,True,True,False,1950.0,2025.0,75,75,73,2025.0,0.83,1.31,0.309,1.43,-5.45,-20.0
+AT-13,Bernstein,Austria,GeoSphere Austria,47.40833,16.26139,630.8,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,75,61,61,2013.0,0.8,0.51,0.334,1.6,,
+AT-15,Bregenz,Austria,GeoSphere Austria,47.49917,9.74611,424.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,76,76,57,2007.0,0.73,1.07,0.347,1.58,,
+AT-16,Brenner,Austria,GeoSphere Austria,47.00722,11.51083,1412.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,71,71,60,2025.0,0.84,0.52,0.322,1.35,,
+AT-17,Bruck an der Mur,Austria,GeoSphere Austria,47.403056,15.233611,489.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,72,2025.0,0.67,0.9,0.39,1.76,-6.67,-20.7
+AT-19,Dellach,Austria,GeoSphere Austria,46.74189,13.08286,628.2,low (<800 m),Alps,True,False,False,1963.0,2025.0,63,63,56,2025.0,0.58,0.72,0.501,1.9,,
+AT-116,Deutschlandsberg,Austria,GeoSphere Austria,46.82167,15.22694,354.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,74,2025.0,0.64,0.52,0.323,1.44,-6.41,-28.6
+AT-137,Döllach,Austria,GeoSphere Austria,46.95806,12.9025,1071.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,74,74,64,2025.0,0.67,1.99,0.334,1.56,-6.29,-34.7
+AT-15300,Enzingerboden,Austria,GeoSphere Austria,47.166667,12.633333,1480.0,mid (800-1500 m),Alps,True,True,False,1963.0,2025.0,63,61,61,2025.0,0.63,0.85,0.358,1.33,-9.29,-31.3
+AT-91,Feistritz ob Bleiburg,Austria,GeoSphere Austria,46.561389,14.765,523.0,low (<800 m),Alps,True,True,False,1961.0,2025.0,61,61,59,2025.0,0.73,0.67,0.487,1.84,-11.08,-36.7
+AT-24,Feldkirch,Austria,GeoSphere Austria,47.27111,9.60972,438.4,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,1.32,0.61,0.413,1.84,-3.46,-12.3
+AT-120,Ferlach,Austria,GeoSphere Austria,46.53111,14.31417,459.1,low (<800 m),Alps,True,True,False,1954.0,2025.0,64,69,66,2025.0,0.49,0.48,0.446,1.66,-10.0,-40.6
+AT-205,Feuerkogel,Austria,GeoSphere Austria,47.81667,13.71778,1618.0,high (1500-2500 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.69,0.59,0.289,1.25,-3.7,-17.8
+AT-187,Friesach,Austria,GeoSphere Austria,46.95861,14.40583,640.0,low (<800 m),Alps,True,True,False,1959.0,2025.0,67,67,67,2025.0,0.71,0.66,0.442,1.68,-6.54,-27.6
+AT-154,Fürstenfeld,Austria,GeoSphere Austria,47.03083,16.08083,271.0,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,76,74,73,2025.0,0.78,0.97,0.376,1.71,-6.38,-23.8
+AT-28,Galtür,Austria,GeoSphere Austria,46.96806,10.18556,1587.0,high (1500-2500 m),Alps,True,False,False,1957.0,2025.0,68,76,58,2008.0,0.67,0.81,0.398,1.58,,
+AT-200,Gleisdorf,Austria,GeoSphere Austria,47.11556,15.70806,377.3,low (<800 m),Alps,True,False,False,1961.0,2025.0,65,65,60,2022.0,0.63,0.81,0.484,1.86,,
+AT-16400,Graz Thalerhof Flughafen,Austria,GeoSphere Austria,46.98056,15.44,340.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,76,76,72,2023.0,0.92,1.06,0.432,2.21,,
+AT-30,Graz Universität/Heinrichstraße,Austria,GeoSphere Austria,47.08,15.448056,366.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,74,2025.0,0.75,1.16,0.428,1.97,-5.56,-22.1
+AT-32,Gumpoldskirchen,Austria,GeoSphere Austria,48.03583,16.28083,212.0,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,66,66,30,1992.0,0.64,0.93,0.384,1.55,,
+AT-176,Hahnenkamm-Ehrenbachhöhe,Austria,GeoSphere Austria,47.41831,12.35928,1793.8,high (1500-2500 m),Alps,True,False,False,1950.0,2025.0,55,46,44,2017.0,1.19,0.67,0.197,0.86,,
+AT-126,Haiming,Austria,GeoSphere Austria,47.25972,10.88944,659.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,66,66,48,2007.0,0.47,0.66,0.441,1.82,,
+AT-166,Hall bei Admont,Austria,GeoSphere Austria,47.59444,14.49083,637.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,70,64,62,2025.0,0.89,1.67,0.46,2.12,-2.73,-6.3
+AT-146,Holzgau,Austria,GeoSphere Austria,47.25758,10.33867,1092.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,76,63,2025.0,0.92,0.81,0.197,0.87,,
+AT-38,Imst,Austria,GeoSphere Austria,47.23694,10.74222,773.0,low (<800 m),Alps,True,False,False,1959.0,2025.0,62,64,45,2007.0,0.75,1.37,0.483,1.78,,
+AT-39,Innsbruck Universität,Austria,GeoSphere Austria,47.25986,11.38425,578.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.59,0.85,0.45,2.0,-6.45,-25.4
+AT-40,Irdning-Gumpenstein,Austria,GeoSphere Austria,47.495,14.09967,697.1,low (<800 m),Alps,True,True,False,1954.0,2025.0,72,72,70,2025.0,0.84,0.69,0.336,1.39,-5.08,-19.0
+AT-193,Jauerling,Austria,GeoSphere Austria,48.33447,15.33911,955.0,mid (800-1500 m),Alpine foreland,True,False,False,1950.0,2025.0,63,65,38,1995.0,0.94,0.47,0.29,1.1,,
+AT-42,Jenbach,Austria,GeoSphere Austria,47.38878,11.75814,529.0,low (<800 m),Alps,True,False,False,1956.0,2025.0,66,66,54,2025.0,0.92,0.96,0.451,1.74,,
+AT-43,Kals,Austria,GeoSphere Austria,47.00478,12.6465,1352.4,mid (800-1500 m),Alps,True,True,False,1952.0,2025.0,69,73,68,2025.0,0.58,1.33,0.405,1.71,-3.33,-16.0
+AT-122,Kanzelhöhe,Austria,GeoSphere Austria,46.67722,13.90194,1520.0,high (1500-2500 m),Alps,True,True,False,1950.0,2025.0,74,75,72,2025.0,0.67,0.97,0.291,1.32,-1.46,-9.0
+AT-118,Kitzbühel,Austria,GeoSphere Austria,47.44389,12.38917,772.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,62,62,47,2025.0,0.61,0.91,0.49,2.2,,
+AT-48,Klagenfurt Flughafen,Austria,GeoSphere Austria,46.64833,14.31833,450.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.85,0.8,0.448,2.04,-6.58,-28.5
+AT-204,Kremsmünster,Austria,GeoSphere Austria,48.055,14.13111,382.0,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.82,0.57,0.427,1.91,-3.12,-8.3
+AT-47,Krimml,Austria,GeoSphere Austria,47.22911,12.18197,1008.8,mid (800-1500 m),Alps,True,True,False,1954.0,2025.0,67,67,67,2025.0,0.49,1.37,0.396,1.66,-4.15,-17.7
+AT-142,Kufstein,Austria,GeoSphere Austria,47.57528,12.16278,490.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,74,2025.0,0.6,0.62,0.413,1.91,-6.0,-23.1
+AT-50,Landeck,Austria,GeoSphere Austria,47.14025,10.56364,795.6,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.8,0.79,0.305,1.33,-4.87,-18.6
+AT-14310,Langen am Arlberg,Austria,GeoSphere Austria,47.134998,10.124722,1270.0,mid (800-1500 m),Alps,False,True,False,1953.0,2007.0,55,76,75,2025.0,0.68,0.87,,,-6.67,-30.5
+AT-51,Langenlebarn,Austria,GeoSphere Austria,48.32389,16.11806,175.3,low (<800 m),Alpine foreland,True,True,False,1963.0,2025.0,63,63,62,2025.0,0.64,0.68,0.526,1.86,-5.0,-12.5
+AT-55,Lienz,Austria,GeoSphere Austria,46.82555,12.80639,661.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,73,2025.0,0.7,0.56,0.396,1.81,-8.25,-41.0
+AT-206,Loibl Tunnel,Austria,GeoSphere Austria,46.44389,14.24917,1096.9,mid (800-1500 m),Alps,True,True,False,1959.0,2025.0,67,67,66,2025.0,0.74,1.08,0.325,1.15,-6.25,-27.6
+AT-59,Mariazell/St.Sebastian Flugfeld,Austria,GeoSphere Austria,47.78917,15.30222,864.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,74,76,75,2025.0,0.8,1.33,0.233,1.05,-6.52,-25.3
+AT-60,Mattsee,Austria,GeoSphere Austria,47.97722,13.10556,502.0,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,72,73,74,2025.0,0.89,1.59,0.372,1.71,-5.0,-19.2
+AT-61,Mayrhofen,Austria,GeoSphere Austria,47.1625,11.85139,640.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,76,76,60,2025.0,0.78,1.02,0.294,1.31,,
+AT-163,Mondsee,Austria,GeoSphere Austria,47.85083,13.34722,480.5,low (<800 m),Alpine foreland,True,True,False,1951.0,2025.0,75,75,70,2024.0,0.75,1.45,0.398,1.75,-5.23,-20.4
+AT-63,Mönichkirchen,Austria,GeoSphere Austria,47.51111,16.03333,991.0,mid (800-1500 m),Alps,True,True,False,1955.0,2025.0,70,70,67,2025.0,0.71,0.23,0.373,1.45,-6.33,-21.3
+AT-167,Mürzzuschlag,Austria,GeoSphere Austria,47.60222,15.67278,705.2,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,74,2025.0,0.83,0.77,0.448,1.99,-1.59,-3.0
+AT-121,Nauders,Austria,GeoSphere Austria,46.89111,10.49694,1330.2,mid (800-1500 m),Alps,True,True,False,1959.0,2025.0,65,65,66,2025.0,0.93,0.59,0.306,1.22,-5.76,-26.5
+AT-64,Neumarkt,Austria,GeoSphere Austria,47.06972,14.42472,869.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,68,67,57,2025.0,0.54,1.69,0.257,1.16,-6.51,-31.3
+AT-66,Obergurgl,Austria,GeoSphere Austria,46.86694,11.02444,1941.0,high (1500-2500 m),Alps,False,True,False,1954.0,2025.0,70,71,71,2025.0,1.3,3.33,,,-3.53,-14.8
+AT-182,Oberwölz,Austria,GeoSphere Austria,47.20206,14.28669,842.1,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,67,67,47,2001.0,0.6,0.66,0.352,1.78,,
+AT-196,Patscherkofel,Austria,GeoSphere Austria,47.20889,11.46222,2251.0,high (1500-2500 m),Alps,True,False,False,1950.0,2025.0,76,76,57,2007.0,1.92,0.7,0.153,0.66,,
+AT-71,Preitenegg,Austria,GeoSphere Austria,46.938333,14.920278,1059.0,mid (800-1500 m),Alps,True,True,False,1951.0,2025.0,75,75,75,2025.0,0.67,1.09,0.348,1.49,-3.33,-12.8
+AT-153,Präbichl,Austria,GeoSphere Austria,47.52158,14.95416,1215.2,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,49,49,26,1980.0,0.63,0.37,0.461,2.46,,
+AT-72,Puchberg am Schneeberg,Austria,GeoSphere Austria,47.79028,15.90694,582.8,low (<800 m),Alps,True,False,False,1950.0,2025.0,76,75,62,2012.0,0.78,0.92,0.386,1.74,,
+AT-73,Radstadt-Tandalier,Austria,GeoSphere Austria,47.38,13.44083,835.0,mid (800-1500 m),Alps,True,False,False,1951.0,2025.0,73,63,53,2023.0,1.09,1.16,0.401,1.9,,
+AT-78,Rauris,Austria,GeoSphere Austria,47.22353,12.99262,933.8,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,76,76,73,2025.0,1.05,0.43,0.332,1.45,-3.27,-10.6
+AT-80,Reichenau an der Rax,Austria,GeoSphere Austria,47.69972,15.83694,488.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,75,73,2025.0,0.78,0.86,0.373,1.68,-3.33,-8.7
+AT-76,Reutte,Austria,GeoSphere Austria,47.49444,10.71528,841.0,mid (800-1500 m),Alps,True,False,False,1957.0,2025.0,69,76,64,2025.0,0.75,1.31,0.391,1.47,,
+AT-127,Rinn,Austria,GeoSphere Austria,47.24917,11.50389,924.1,mid (800-1500 m),Alps,True,False,False,1957.0,2025.0,68,68,50,2007.0,0.74,0.54,0.496,1.98,,
+AT-131,Salzburg Flughafen,Austria,GeoSphere Austria,47.78944,13.00861,430.0,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,76,72,73,2024.0,0.74,0.63,0.359,1.61,-4.57,-16.4
+AT-85,Schmittenhöhe,Austria,GeoSphere Austria,47.32872,12.73794,1955.6,high (1500-2500 m),Alps,True,False,False,1950.0,2025.0,72,70,52,2005.0,0.92,0.6,0.388,1.79,,
+AT-172,Schoppernau,Austria,GeoSphere Austria,47.31139,10.01778,839.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,76,63,2025.0,0.77,0.62,0.272,1.24,,
+AT-11200,Schoppernau,Austria,GeoSphere Austria,47.311111,10.018611,835.0,mid (800-1500 m),Alps,False,True,False,1950.0,2007.0,58,76,75,2025.0,0.54,0.62,,,-3.48,-17.0
+AT-173,Schröcken,Austria,GeoSphere Austria,47.26167,10.08611,1244.0,mid (800-1500 m),Alps,True,False,False,1958.0,2025.0,66,76,63,2025.0,0.68,0.46,0.493,1.91,,
+AT-86,Schöckl,Austria,GeoSphere Austria,47.19861,15.46639,1443.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,76,54,2024.0,0.76,0.44,0.332,1.48,,
+AT-124,Seckau,Austria,GeoSphere Austria,47.27083,14.77861,872.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,71,71,70,2025.0,0.69,0.75,0.177,0.87,-5.87,-25.1
+AT-87,Seefeld,Austria,GeoSphere Austria,47.32478,11.17542,1181.9,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,72,73,66,2025.0,0.96,1.8,0.167,0.53,-3.24,-13.8
+AT-88,Semmering,Austria,GeoSphere Austria,47.63325,15.82839,987.6,mid (800-1500 m),Alps,True,True,False,1952.0,2025.0,63,57,62,2025.0,2.34,0.67,0.036,-0.43,-6.18,-19.4
+AT-130,Sillian,Austria,GeoSphere Austria,46.74644,12.42358,1081.4,mid (800-1500 m),Alps,True,True,False,1952.0,2025.0,69,72,59,2025.0,0.51,1.7,0.414,1.76,-4.21,-21.9
+AT-213,Sonnblick,Austria,GeoSphere Austria,47.05417,12.9575,3109.0,summit (>2500 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.56,0.27,0.364,1.65,-0.83,-9.8
+AT-90,St.Andrä im Lavanttal,Austria,GeoSphere Austria,46.76417,14.82806,403.0,low (<800 m),Alps,True,True,False,1961.0,2025.0,62,62,58,2024.0,0.72,1.34,0.584,2.23,-10.67,-29.6
+AT-119,St.Anton am Arlberg,Austria,GeoSphere Austria,47.13139,10.26667,1304.1,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,70,70,55,2025.0,1.1,1.51,0.423,1.7,,
+AT-185,St.Jakob im Defereggental,Austria,GeoSphere Austria,46.91694,12.35389,1383.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,74,75,74,2025.0,0.69,1.75,0.173,0.77,-4.1,-20.6
+AT-93,St.Pölten Landhaus,Austria,GeoSphere Austria,48.19972,15.63111,273.6,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,76,76,74,2025.0,0.73,0.73,0.369,1.59,-4.47,-17.0
+AT-109,St.Wolfgang,Austria,GeoSphere Austria,47.74028,13.44194,544.0,low (<800 m),Alps,True,False,False,1965.0,2025.0,57,57,35,2005.0,0.48,1.19,0.501,1.89,,
+AT-97,Stolzalpe,Austria,GeoSphere Austria,47.12303,14.18822,1291.0,mid (800-1500 m),Alps,True,False,False,1951.0,2025.0,69,69,56,2025.0,0.77,1.37,0.21,1.0,,
+AT-98,Tamsweg,Austria,GeoSphere Austria,47.13306,13.80833,1025.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,75,75,73,2025.0,0.84,1.02,0.423,1.97,-4.29,-15.9
+AT-136,Umhausen,Austria,GeoSphere Austria,47.13917,10.92889,1035.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.89,0.69,0.245,1.03,-3.33,-16.6
+AT-100,Villach Stadt,Austria,GeoSphere Austria,46.61806,13.87389,493.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,73,73,71,2025.0,0.88,1.31,0.536,2.4,-6.51,-30.5
+AT-20020,Villacher Alpe,Austria,GeoSphere Austria,46.60361,13.67333,2140.0,high (1500-2500 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.62,0.57,0.36,1.66,-3.75,-21.1
+AT-101,Waidhofen an der Ybbs,Austria,GeoSphere Austria,47.94556,14.80972,384.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,71,71,51,2004.0,1.44,0.72,0.349,1.62,,
+AT-103,Weitensfeld,Austria,GeoSphere Austria,46.84917,14.19083,704.0,low (<800 m),Alps,True,True,False,1953.0,2025.0,73,73,69,2025.0,0.74,1.1,0.412,1.76,-4.42,-28.1
+AT-105,Wien Hohe Warte,Austria,GeoSphere Austria,48.24861,16.35639,198.0,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.77,0.59,0.375,1.67,-4.17,-15.8
+AT-106,Wien Mariabrunn,Austria,GeoSphere Austria,48.20694,16.22944,225.0,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,69,69,41,2014.0,0.85,0.86,0.377,1.84,,
+AT-107,Wien Unterlaa,Austria,GeoSphere Austria,48.125,16.41944,200.0,low (<800 m),Alpine foreland,True,False,False,1964.0,2025.0,62,60,21,2002.0,0.81,0.71,0.428,1.43,,
+AT-112,Wiener Neustadt Flugplatz,Austria,GeoSphere Austria,47.83233,16.23147,275.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,74,74,71,2025.0,0.79,0.77,0.336,1.47,-2.5,-5.4
+AT-202,Wörterberg,Austria,GeoSphere Austria,47.22619,16.09678,403.6,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,76,76,73,2025.0,0.85,1.16,0.292,1.3,-4.69,-15.7
+AT-115,Zeltweg,Austria,GeoSphere Austria,47.19983,14.74689,677.6,low (<800 m),Alps,True,True,False,1963.0,2025.0,63,63,63,2025.0,0.76,0.53,0.467,1.78,-7.5,-22.3
+FR-05007001,Arvieux La Chalp,France,Meteo-France,44.781167,6.736667,1690.0,high (1500-2500 m),Alps,True,False,False,1951.0,2025.0,75,75,56,2025.0,1.35,0.98,0.334,1.5,,
+FR-38021001,Autrans,France,Meteo-France,45.182,5.552167,1069.0,mid (800-1500 m),Alps,True,False,False,1956.0,2025.0,65,71,54,2017.0,1.32,1.87,0.329,1.29,,
+FR-73026001,Avrieux,France,Meteo-France,45.214,6.716833,1104.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,72,0,,0.66,0.88,0.289,1.27,,
+FR-74024001,Ayze,France,Meteo-France,46.0795,6.431333,449.0,low (<800 m),Alps,True,False,False,1951.0,2025.0,62,76,35,2025.0,0.68,1.57,0.486,1.9,,
+FR-04019001,Barcelonnette,France,Meteo-France,44.391167,6.670167,1155.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,61,65,28,2025.0,1.04,1.79,0.237,0.81,,
+FR-73034002,Beaufort-Sur-Doron,France,Meteo-France,45.691,6.568667,1036.0,mid (800-1500 m),Alps,True,True,False,1951.0,2025.0,73,75,65,2024.0,0.84,0.69,0.462,2.13,-5.53,-23.0
+FR-73040005,Bessans-Clim,France,Meteo-France,45.322833,7.002333,1731.0,high (1500-2500 m),Alps,False,True,False,1985.0,2025.0,41,75,67,2025.0,0.64,1.2,,,-2.86,-11.3
+FR-38040001,Besse,France,Meteo-France,45.071167,6.168,1520.0,high (1500-2500 m),Alps,True,False,False,1959.0,2025.0,63,74,20,2020.0,1.12,0.86,0.529,2.09,,
+FR-73054001,Bourg St Maurice,France,Meteo-France,45.612667,6.763333,865.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.75,0.7,0.444,2.03,-4.69,-17.1
+FR-06029001,Cannes,France,Meteo-France,43.5565,6.9505,2.0,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,76,76,12,1992.0,0.58,0.62,0.325,1.52,,
+FR-84031001,Carpentras,France,Meteo-France,44.083667,5.058333,98.0,low (<800 m),Alps,True,False,False,1964.0,2025.0,62,62,33,2025.0,0.63,0.73,0.398,1.53,,
+FR-05026001,Ceillac,France,Meteo-France,44.671167,6.776167,1665.0,high (1500-2500 m),Alps,True,False,False,1951.0,2025.0,72,72,32,2025.0,1.11,1.62,0.413,1.94,,
+FR-73064001,Challes Les Eaux,France,Meteo-France,45.565167,5.970333,298.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,75,75,2,2012.0,0.92,1.26,0.415,1.99,,
+FR-74056001,Chamonix,France,Meteo-France,45.9295,6.8775,1042.0,mid (800-1500 m),Alps,True,True,False,1951.0,2025.0,75,76,62,2025.0,0.75,1.46,0.419,1.81,-5.0,-26.1
+FR-05064001,Chapelle-En-Valgaudemar,France,Meteo-France,44.81,6.195333,1270.0,mid (800-1500 m),Alps,True,False,False,1951.0,2024.0,74,75,56,2025.0,0.54,1.22,0.266,1.21,,
+FR-74087001,Contamine-Sur- Arve,France,Meteo-France,46.128667,6.34,452.0,low (<800 m),Alps,True,False,False,1951.0,2025.0,65,74,29,2023.0,0.75,0.86,0.468,1.82,,
+FR-74085001,Contamines Mj,France,Meteo-France,45.822333,6.728833,1180.0,mid (800-1500 m),Alps,False,True,False,1951.0,2025.0,56,76,63,2025.0,0.72,0.6,,,-6.73,-22.3
+FR-05046001,Embrun,France,Meteo-France,44.571167,6.508667,873.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,76,17,2025.0,0.54,0.74,0.332,1.5,,
+FR-74134002,Gets (Les),France,Meteo-France,46.158667,6.670333,1172.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,63,73,56,2020.0,0.89,0.9,0.437,1.72,,
+FR-38442001,Grande-Chartreuse,France,Meteo-France,45.363333,5.791833,945.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,67,75,58,2022.0,0.66,0.9,0.318,1.2,,
+FR-74137001,Groisy_Sapc,France,Meteo-France,46.012667,6.1745,670.0,low (<800 m),Alps,True,True,False,1964.0,2025.0,62,62,62,2025.0,0.76,1.12,0.471,1.66,-5.88,-20.2
+FR-06071001,Guillaumes-Obs,France,Meteo-France,44.090667,6.852333,788.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,66,75,7,2019.0,0.71,1.71,0.276,1.47,,
+FR-05079001,Le Monetier Les Bains,France,Meteo-France,44.9715,6.514167,1459.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,73,75,34,2015.0,0.96,1.1,0.233,1.01,,
+FR-05098001,Les Orres,France,Meteo-France,44.508833,6.559333,1457.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,66,72,51,2023.0,0.83,0.72,0.288,1.13,,
+FR-26168001,Lus L Croix Hte,France,Meteo-France,44.672833,5.710833,1059.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,75,76,16,2025.0,1.03,1.19,0.444,2.15,,
+FR-74173001,Megeve,France,Meteo-France,45.855333,6.608167,1080.0,mid (800-1500 m),Alps,True,True,False,1951.0,2025.0,66,73,62,2025.0,1.04,0.94,0.496,2.29,-4.8,-18.2
+FR-38242001,Monestier,France,Meteo-France,44.921667,5.6375,806.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,74,76,22,2004.0,0.85,1.2,0.356,1.61,,
+FR-26211001,Montsegur-S-Lau,France,Meteo-France,44.3615,4.860833,146.0,low (<800 m),Alpine foreland,True,False,False,1951.0,2024.0,73,74,0,,1.18,1.4,0.33,1.42,,
+FR-73181001,Moutiers,France,Meteo-France,45.484667,6.534167,480.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,74,75,15,2008.0,0.93,0.85,0.449,2.13,,
+FR-06088001,Nice,France,Meteo-France,43.648833,7.209,2.0,low (<800 m),Alpine foreland,True,False,False,1950.0,2025.0,76,76,32,2025.0,0.46,1.07,0.322,1.53,,
+FR-84087001,Orange,France,Meteo-France,44.1445,4.861,57.0,low (<800 m),Alpine foreland,True,False,False,1953.0,2025.0,73,75,41,2025.0,0.51,0.69,0.363,1.59,,
+FR-38299001,Pellafol-Chaneaux,France,Meteo-France,44.784167,5.906167,947.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,63,72,39,2021.0,0.8,1.03,0.398,1.49,,
+FR-73206001,Pralognan La Vanoise,France,Meteo-France,45.386,6.716667,1420.0,mid (800-1500 m),Alps,False,True,False,1950.0,2023.0,71,73,65,2024.0,1.2,1.27,,,-0.5,-2.4
+FR-26340001,Sederon,France,Meteo-France,44.202333,5.538833,804.0,mid (800-1500 m),Alps,True,False,False,1965.0,2025.0,61,61,15,2019.0,0.68,1.84,0.359,1.29,,
+FR-04049001,St Auban,France,Meteo-France,44.062167,5.989667,458.0,low (<800 m),Alps,True,False,False,1954.0,2025.0,72,72,33,2025.0,0.78,0.52,0.294,1.22,,
+FR-05142001,St Firmin,France,Meteo-France,44.7825,6.035,935.0,mid (800-1500 m),Alps,True,False,False,1951.0,2025.0,75,75,26,2022.0,1.14,1.94,0.422,1.99,,
+FR-05157001,St Veran,France,Meteo-France,44.6985,6.870167,1992.0,high (1500-2500 m),Alps,True,False,False,1951.0,2025.0,75,76,47,2018.0,0.9,1.02,0.304,1.29,,
+FR-73220001,St-Alban Des Hurtieres,France,Meteo-France,45.477167,6.271333,610.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,62,75,53,2021.0,1.01,0.93,0.348,1.23,,
+FR-38366001,St-Baudille,France,Meteo-France,44.796,5.796167,1040.0,mid (800-1500 m),Alps,True,False,False,1961.0,2025.0,65,67,41,2022.0,0.63,1.31,0.377,1.42,,
+FR-26307001,St-Jean-En-Roya,France,Meteo-France,45.009167,5.2925,308.0,low (<800 m),Alps,True,False,False,1950.0,2025.0,76,75,13,2017.0,0.92,1.47,0.345,1.58,,
+FR-73257001,St-Martin De Belleville,France,Meteo-France,45.368167,6.5105,1443.0,mid (800-1500 m),Alps,False,True,False,1983.0,2025.0,43,68,62,2025.0,0.88,0.9,,,-2.0,-8.3
+FR-73261001,St-Michel De Maurienne Le Thyl,France,Meteo-France,45.223667,6.490833,1345.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,76,59,2022.0,1.02,1.01,0.338,1.54,,
+FR-73290002,Termignon-Clim,France,Meteo-France,45.274833,6.8145,1280.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,72,74,32,2022.0,0.91,1.9,0.338,1.56,,
+FR-74280001,Thones,France,Meteo-France,45.877833,6.323,630.0,low (<800 m),Alps,True,False,False,1951.0,2025.0,73,76,47,2013.0,0.88,0.58,0.391,1.82,,
+FR-74281001,Thonon-Inrae,France,Meteo-France,46.366667,6.455,376.0,low (<800 m),Alps,True,False,False,1951.0,2025.0,73,76,0,,0.59,0.53,0.313,1.36,,
+FR-38548001,Villard-De-Lans,France,Meteo-France,45.0785,5.561,1027.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,67,66,45,2025.0,0.72,1.18,0.288,1.12,,
+DE-00217,Attenkam,Germany,DWD,47.8774,11.3643,670.0,low (<800 m),Alpine foreland,True,True,False,1950.0,2025.0,75,75,74,2025.0,0.75,1.42,0.286,1.32,-2.86,-10.3
+DE-01550,Garmisch-Partenkirchen,Germany,DWD,47.483,11.0621,719.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,76,76,73,2025.0,1.36,0.96,0.212,0.99,-4.29,-19.7
+DE-02290,Hohenpeißenberg,Germany,DWD,47.8009,11.0108,977.0,mid (800-1500 m),Alpine foreland,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.76,0.57,0.365,1.6,-8.0,-35.2
+DE-02559,Kempten,Germany,DWD,47.7233,10.3348,705.0,low (<800 m),Alpine foreland,True,True,False,1952.0,2025.0,74,74,70,2025.0,0.73,0.62,0.393,1.67,-6.76,-27.4
+DE-03679,Kiefersfelden-Gach,Germany,DWD,47.6187,12.1665,518.0,low (<800 m),Alps,True,True,False,1950.0,2025.0,68,68,68,2025.0,0.67,0.61,0.306,1.48,-6.81,-32.0
+DE-03307,Mittenwald-Buckelwiesen,Germany,DWD,47.4814,11.2649,983.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,72,72,72,2025.0,0.99,1.05,0.103,0.56,-1.69,-7.1
+DE-03730,Oberstdorf,Germany,DWD,47.3984,10.2759,806.0,mid (800-1500 m),Alps,True,True,False,1950.0,2025.0,76,76,74,2025.0,0.86,1.07,0.222,0.94,-6.0,-28.8
+DE-05941,Reit im Winkl-Groißenbach,Germany,DWD,47.6721,12.4756,680.0,low (<800 m),Alps,True,True,False,1950.0,2024.0,69,69,70,2024.0,0.76,1.36,0.334,1.59,-5.43,-30.0
+DE-05792,Zugspitze,Germany,DWD,47.421,10.9848,2956.0,summit (>2500 m),Alps,True,True,False,1950.0,2025.0,76,76,75,2025.0,0.61,0.7,0.259,1.15,-4.0,-13.7
+GHCN-SIE00105938,Kredarica,Slovenia,NOAA GHCN-Daily,46.3792,13.8539,2514.0,summit (>2500 m),Alps,True,False,False,1955.0,2025.0,69,69,57,2023.0,0.7,0.45,0.328,1.34,,
+CH-NIME-ABO,Adelboden,Switzerland,MeteoSwiss NIME,46.491703,7.560703,1321.0,mid (800-1500 m),Alps,False,True,False,,,0,76,59,2025.0,,,,,-10.0,-43.3
+CH-NIME-AIR,Airolo,Switzerland,MeteoSwiss NIME,46.526142,8.597444,1139.0,mid (800-1500 m),Alps,False,True,False,,,0,76,67,2025.0,,,,,-6.86,-32.1
+CH-SMN-ALT,Altdorf,Switzerland,MeteoSwiss SMN,46.887069,8.621894,438.0,low (<800 m),Alps,True,False,True,1953.0,2025.0,73,76,1,2025.0,0.78,0.41,0.369,1.58,,
+CH-NIME-ALT,Altdorf,Switzerland,MeteoSwiss NIME,46.887069,8.621894,438.0,low (<800 m),Alps,False,True,False,,,0,76,67,2025.0,,,,,-4.44,-16.9
+CH-SMN-ARO,Arosa,Switzerland,MeteoSwiss SMN,46.792661,9.679014,1878.0,high (1500-2500 m),Alps,True,False,False,1950.0,2025.0,76,76,0,,0.64,1.36,0.369,1.81,,
+CH-NIME-ARO,Arosa,Switzerland,MeteoSwiss NIME,46.792661,9.679014,1878.0,high (1500-2500 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-4.19,-21.1
+CH-SMN-RAG,Bad Ragaz,Switzerland,MeteoSwiss SMN,47.016631,9.502594,497.0,low (<800 m),Alps,True,False,True,1950.0,2025.0,76,76,0,,0.81,0.33,0.379,1.74,,
+CH-SMN-BER,Bern / Zollikofen,Switzerland,MeteoSwiss SMN,46.990744,7.464061,553.0,low (<800 m),Alpine foreland,True,False,True,1950.0,2025.0,76,76,11,2025.0,0.63,0.46,0.353,1.63,,
+CH-NIME-BER,Bern / Zollikofen,Switzerland,MeteoSwiss NIME,46.990744,7.464061,553.0,low (<800 m),Alpine foreland,False,True,False,,,0,76,75,2025.0,,,,,-3.75,-14.7
+CH-NIME-BIV,Bivio,Switzerland,MeteoSwiss NIME,46.462494,9.668639,1856.0,high (1500-2500 m),Alps,False,True,False,,,0,76,57,2025.0,,,,,-5.32,-21.8
+CH-NIME-BOS,Bosco/Gurin,Switzerland,MeteoSwiss NIME,46.316789,8.488719,1486.0,mid (800-1500 m),Alps,False,True,False,,,0,67,62,2025.0,,,,,-7.8,-36.7
+CH-SMN-CHU,Chur,Switzerland,MeteoSwiss SMN,46.870572,9.530761,556.0,low (<800 m),Alps,True,False,False,1958.0,2025.0,68,76,0,,0.88,1.1,0.364,1.33,,
+CH-NIME-CHU,Chur,Switzerland,MeteoSwiss NIME,46.870572,9.530761,556.0,low (<800 m),Alps,False,True,False,,,0,76,67,2025.0,,,,,-7.05,-28.8
+CH-SMN-CHD,Château-d'Oex,Switzerland,MeteoSwiss SMN,46.479819,7.139656,1028.0,mid (800-1500 m),Alps,True,False,True,1950.0,2025.0,76,76,1,2024.0,0.81,0.53,0.354,1.64,,
+CH-NIME-CHD,Château-d'Oex,Switzerland,MeteoSwiss NIME,46.479819,7.139656,1028.0,mid (800-1500 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-4.15,-17.4
+CH-SMN-GSB,Col du Grand St-Bernard,Switzerland,MeteoSwiss SMN,45.869092,7.170683,2472.0,high (1500-2500 m),Alps,True,False,True,1965.0,2025.0,61,75,0,,0.63,0.42,0.401,1.41,,
+CH-SMN-DAV,Davos,Switzerland,MeteoSwiss SMN,46.812969,9.843558,1594.0,high (1500-2500 m),Alps,True,False,True,1950.0,2025.0,76,76,13,2025.0,0.73,0.38,0.374,1.72,,
+CH-NIME-DAV,Davos,Switzerland,MeteoSwiss NIME,46.812969,9.843558,1594.0,high (1500-2500 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-3.97,-22.4
+CH-SMN-DIS,Disentis,Switzerland,MeteoSwiss SMN,46.706569,8.853478,1197.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,67,67,11,2025.0,0.94,0.46,0.241,0.83,,
+CH-NIME-DIS,Disentis,Switzerland,MeteoSwiss NIME,46.706569,8.853478,1197.0,mid (800-1500 m),Alps,False,True,False,,,0,67,59,2025.0,,,,,-7.14,-26.3
+CH-NIME-EIN,Einsiedeln,Switzerland,MeteoSwiss NIME,47.133042,8.756556,911.0,mid (800-1500 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-4.87,-20.8
+CH-NIME-ELM,Elm,Switzerland,MeteoSwiss NIME,46.923742,9.175347,958.0,mid (800-1500 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-7.09,-34.2
+CH-SMN-GRA,Fribourg / Grangeneuve,Switzerland,MeteoSwiss SMN,46.7714,7.113736,651.0,low (<800 m),Alpine foreland,True,False,False,1965.0,2025.0,58,74,2,2025.0,0.54,0.88,0.39,1.53,,
+CH-NIME-GRA,Fribourg / Grangeneuve,Switzerland,MeteoSwiss NIME,46.7714,7.113736,651.0,low (<800 m),Alpine foreland,False,True,False,,,0,74,60,2025.0,,,,,-5.45,-21.1
+CH-NIME-GAD,Gadmen,Switzerland,MeteoSwiss NIME,46.73685,8.351136,1190.0,mid (800-1500 m),Alps,False,True,False,,,0,76,64,2025.0,,,,,-4.24,-13.5
+CH-SMN-GVE,Genève / Cointrin,Switzerland,MeteoSwiss SMN,46.247519,6.127742,411.0,low (<800 m),Alpine foreland,True,False,True,1950.0,2025.0,76,76,3,2025.0,0.69,0.48,0.342,1.61,,
+CH-NIME-GVE,Genève / Cointrin,Switzerland,MeteoSwiss NIME,46.247519,6.127742,411.0,low (<800 m),Alpine foreland,False,True,False,,,0,76,67,2025.0,,,,,-2.22,-7.6
+CH-SMN-GLA,Glarus,Switzerland,MeteoSwiss SMN,47.034586,9.066961,517.0,low (<800 m),Alps,True,False,False,1960.0,2025.0,66,76,0,,0.72,0.4,0.31,1.08,,
+CH-NIME-GRH,Grimsel Hospiz,Switzerland,MeteoSwiss NIME,46.571689,8.333256,1980.0,high (1500-2500 m),Alps,False,True,False,,,0,76,60,2025.0,,,,,-6.91,-25.9
+CH-NIME-GTT,Guttannen,Switzerland,MeteoSwiss NIME,46.656444,8.291717,1055.0,mid (800-1500 m),Alps,False,True,False,,,0,76,71,2025.0,,,,,-4.39,-23.5
+CH-NIME-GOS,Göschenen,Switzerland,MeteoSwiss NIME,46.692678,8.595364,950.0,mid (800-1500 m),Alps,False,True,False,,,0,76,65,2025.0,,,,,-6.63,-26.4
+CH-SMN-GUE,"Gütsch, Andermatt",Switzerland,MeteoSwiss SMN,46.652475,8.615531,2286.0,high (1500-2500 m),Alps,True,False,False,1954.0,2025.0,72,68,14,2025.0,0.66,0.46,0.391,1.66,,
+CH-SMN-INT,Interlaken,Switzerland,MeteoSwiss SMN,46.672033,7.87045,578.0,low (<800 m),Alps,True,False,False,1958.0,2025.0,67,76,0,,0.76,1.55,0.329,1.23,,
+CH-SMN-JUN,Jungfraujoch,Switzerland,MeteoSwiss SMN,46.547556,7.985444,3571.0,summit (>2500 m),Alps,True,False,True,1961.0,2025.0,65,0,0,,0.57,0.35,0.369,1.43,,
+CH-NIME-LAG,Langnau i.E.,Switzerland,MeteoSwiss NIME,46.939633,7.806425,744.0,low (<800 m),Alpine foreland,False,True,False,,,0,76,67,2025.0,,,,,-4.83,-18.6
+CH-NIME-DIB,Les Diablerets,Switzerland,MeteoSwiss NIME,46.346806,7.166225,1190.0,mid (800-1500 m),Alps,False,True,False,,,0,65,59,2025.0,,,,,-9.41,-33.5
+CH-NIME-TFD,Linthal / Tierfehd,Switzerland,MeteoSwiss NIME,46.879233,8.983378,808.0,mid (800-1500 m),Alps,False,True,False,,,0,57,59,2025.0,,,,,-7.5,-28.4
+CH-SMN-OTL,Locarno / Monti,Switzerland,MeteoSwiss SMN,46.172256,8.787494,367.0,low (<800 m),Alps,True,False,True,1950.0,2024.0,75,76,1,2025.0,0.56,0.36,0.366,1.68,,
+CH-NIME-OTL,Locarno / Monti,Switzerland,MeteoSwiss NIME,46.172256,8.787494,367.0,low (<800 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-1.47,-9.1
+CH-SMN-LUG,Lugano,Switzerland,MeteoSwiss SMN,46.004217,8.960322,273.0,low (<800 m),Alps,True,False,True,1950.0,2025.0,76,76,0,,0.81,0.46,0.366,1.65,,
+CH-NIME-LUG,Lugano,Switzerland,MeteoSwiss NIME,46.004217,8.960322,273.0,low (<800 m),Alps,False,True,False,,,0,76,75,2025.0,,,,,-0.82,-6.5
+CH-SMN-LUZ,Luzern,Switzerland,MeteoSwiss SMN,47.036439,8.301022,454.0,low (<800 m),Alpine foreland,True,False,True,1950.0,2025.0,76,76,1,2025.0,0.76,0.34,0.344,1.63,,
+CH-NIME-LUZ,Luzern,Switzerland,MeteoSwiss NIME,47.036439,8.301022,454.0,low (<800 m),Alpine foreland,False,True,False,,,0,76,64,2025.0,,,,,-5.36,-21.0
+CH-SMN-MAG,Magadino / Cadenazzo,Switzerland,MeteoSwiss SMN,46.160025,8.933672,203.0,low (<800 m),Alps,True,False,False,1954.0,2025.0,72,68,1,2025.0,0.85,0.55,0.31,1.32,,
+CH-NIME-MAS,Marsens,Switzerland,MeteoSwiss NIME,46.656486,7.069669,715.0,low (<800 m),Alpine foreland,False,True,False,,,0,76,64,2025.0,,,,,-5.77,-27.3
+CH-SMN-MER,Meiringen,Switzerland,MeteoSwiss SMN,46.732222,8.169247,589.0,low (<800 m),Alps,True,False,True,1959.0,2025.0,67,76,0,,0.59,0.48,0.419,1.62,,
+CH-NIME-MER,Meiringen,Switzerland,MeteoSwiss NIME,46.732222,8.169247,589.0,low (<800 m),Alps,False,True,False,,,0,76,67,2025.0,,,,,-3.81,-12.8
+CH-SMN-MVE,Montana,Switzerland,MeteoSwiss SMN,46.298806,7.460814,1423.0,mid (800-1500 m),Alps,True,False,False,1950.0,2025.0,76,76,0,,1.26,0.72,0.184,0.89,,
+CH-NIME-MVE,Montana,Switzerland,MeteoSwiss NIME,46.298806,7.460814,1423.0,mid (800-1500 m),Alps,False,True,False,,,0,76,71,2025.0,,,,,-0.95,-1.5
+CH-SMN-CGI,Nyon / Changins,Switzerland,MeteoSwiss SMN,46.401053,6.227722,458.0,low (<800 m),Alpine foreland,True,False,False,1965.0,2025.0,61,61,8,2025.0,0.67,0.79,0.383,1.35,,
+CH-SMN-PAY,Payerne,Switzerland,MeteoSwiss SMN,46.811581,6.942469,490.0,low (<800 m),Alpine foreland,True,False,True,1965.0,2025.0,61,61,3,2025.0,0.57,0.62,0.444,1.6,,
+CH-SMN-ROB,Poschiavo / Robbia,Switzerland,MeteoSwiss SMN,46.347217,10.063031,1078.0,mid (800-1500 m),Alps,True,False,False,1959.0,2025.0,67,67,16,2025.0,0.82,0.85,0.293,1.02,,
+CH-NIME-ROB,Poschiavo / Robbia,Switzerland,MeteoSwiss NIME,46.347217,10.063031,1078.0,mid (800-1500 m),Alps,False,True,False,,,0,67,65,2025.0,,,,,-8.25,-35.4
+CH-SMN-SAM,Samedan,Switzerland,MeteoSwiss SMN,46.526247,9.879469,1709.0,high (1500-2500 m),Alps,True,False,True,1950.0,2025.0,76,46,14,2025.0,0.68,0.69,0.372,1.68,,
+CH-NIME-SCU,Scuol,Switzerland,MeteoSwiss NIME,46.793275,10.283267,1304.0,mid (800-1500 m),Alps,False,True,False,,,0,76,66,2025.0,,,,,-4.38,-20.9
+CH-NIME-SIA,Segl-Maria,Switzerland,MeteoSwiss NIME,46.432331,9.762325,1804.0,high (1500-2500 m),Alps,False,True,False,,,0,76,72,2025.0,,,,,-5.62,-31.8
+CH-SMN-SIO,Sion,Switzerland,MeteoSwiss SMN,46.21865,7.330203,482.0,low (<800 m),Alps,True,False,True,1959.0,2025.0,67,68,2,2025.0,0.63,0.74,0.439,1.75,,
+CH-NIME-SIO,Sion,Switzerland,MeteoSwiss NIME,46.21865,7.330203,482.0,low (<800 m),Alps,False,True,False,,,0,68,67,2025.0,,,,,-3.12,-16.9
+CH-SMN-STG,St. Gallen,Switzerland,MeteoSwiss SMN,47.425475,9.398528,776.0,low (<800 m),Alpine foreland,True,False,True,1959.0,2025.0,67,76,9,2025.0,0.59,0.45,0.432,1.62,,
+CH-NIME-STG,St. Gallen,Switzerland,MeteoSwiss NIME,47.425475,9.398528,776.0,low (<800 m),Alpine foreland,False,True,False,,,0,76,66,2025.0,,,,,-3.91,-9.9
+CH-NIME-SMM,"Sta. Maria, Val Müstair",Switzerland,MeteoSwiss NIME,46.602256,10.426314,1386.0,mid (800-1500 m),Alps,False,True,False,,,0,76,66,2025.0,,,,,-3.87,-15.5
+CH-SMN-SAE,Säntis,Switzerland,MeteoSwiss SMN,47.249447,9.343469,2501.0,summit (>2500 m),Alps,True,False,True,1950.0,2025.0,76,76,0,,0.68,0.32,0.347,1.64,,
+CH-NIME-SAE,Säntis,Switzerland,MeteoSwiss NIME,47.249447,9.343469,2501.0,summit (>2500 m),Alps,False,True,False,,,0,76,74,2025.0,,,,,4.29,21.7
+CH-NIME-TEU,"Teufen, AR",Switzerland,MeteoSwiss NIME,47.387917,9.396069,834.0,mid (800-1500 m),Alps,False,True,False,,,0,76,41,2025.0,,,,,-6.48,-24.8
+CH-NIME-URB,Urnerboden,Switzerland,MeteoSwiss NIME,46.898806,8.917075,1395.0,mid (800-1500 m),Alps,False,True,False,,,0,65,62,2025.0,,,,,-8.91,-40.3
+CH-NIME-WFJ,Weissfluhjoch,Switzerland,MeteoSwiss NIME,46.833342,9.806397,2691.0,summit (>2500 m),Alps,False,True,False,,,0,66,67,2025.0,,,,,-4.47,-19.4
+CH-NIME-ZER,Zermatt,Switzerland,MeteoSwiss NIME,46.029272,7.752433,1638.0,high (1500-2500 m),Alps,False,True,False,,,0,76,63,2025.0,,,,,-5.65,-24.1
