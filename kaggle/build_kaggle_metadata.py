@@ -186,7 +186,7 @@ EDITIONS = {
                 + COMMON_SOURCES + [f"Build code: {GITHUB}"],
         upload=ROOT.parent / "kaggle_upload" / "global",
         cover_from=ROOT / "output" / "annual_climate_indices.csv",
-        cover_title="ClimateShift-75", cover_sub="483 stations · 1950 → 2025",
+        cover_title="ClimateShift-75", cover_sub="1950 → 2025",
         intro=f"""**Climate change, measured.** 75 years of daily thermometer, rain-gauge and snow readings from 483 weather
 stations in 27 countries, with ready-made climate-change indicators (heatwaves, warm nights, frost, heavy rain,
 drought spells, snow cover), per-station trend tests, and the global drivers (CO₂, global temperature, El Niño).
@@ -219,7 +219,7 @@ drought spells, snow cover), per-station trend tests, and the global drivers (CO
                 + COMMON_SOURCES + [f"Build code: {GITHUB}"],
         upload=ROOT.parent / "kaggle_upload" / "alps",
         cover_from=ROOT / "alps" / "output" / "annual_climate_indices.csv",
-        cover_title="ClimateShift-Alps", cover_sub="snow · weather · glaciers · 1950 → 2025",
+        cover_title="ClimateShift-Alps", cover_sub="1950 → 2025",
         intro=f"""**How climate change is reshaping the European Alps.** Daily weather and snow from 219 stations in
 Switzerland, Austria, France, Germany and Slovenia (up to Jungfraujoch, 3,571 m), 75 winters of snow-cover indicators,
 and the yearly mass balance of 44 Swiss glaciers. One harmonised, quality-controlled dataset from five national
@@ -247,10 +247,13 @@ def cover(ann_path, out, title, sub):
     ax = fig.add_axes([0, 0, 1, 1])
     ax.bar(net.index, 1, width=1, color=plt.cm.RdBu_r(TwoSlopeNorm(0, -lim, lim)(net.values)))
     ax.set_xlim(net.index.min() - .5, net.index.max() + .5); ax.set_ylim(0, 1); ax.axis("off")
-    fig.patches.append(plt.Rectangle((0, .33), 1, .38, transform=fig.transFigure, color="#111", alpha=.62))
+    # everything stays inside the centre 280 px, so the square thumbnail shows the full name
+    fig.patches.append(plt.Rectangle((0, .2), 1, .6, transform=fig.transFigure, color="#111", alpha=.62))
     kw = dict(color="white", ha="center", fontweight="bold")
-    fig.text(.5, .56, title, fontsize=27 if len(title) < 16 else 23, **kw)
-    fig.text(.5, .40, sub, fontsize=11, **kw)
+    first, second = title.split("-", 1)
+    fig.text(.5, .60, first, fontsize=24, va="center", **kw)
+    fig.text(.5, .43, second, fontsize=26, va="center", color="#ffb3a7", ha="center", fontweight="bold")
+    fig.text(.5, .28, sub, fontsize=11, va="center", **kw)
     fig.savefig(out, dpi=100); plt.close(fig)
 
 
