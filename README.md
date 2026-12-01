@@ -22,7 +22,7 @@ Everything is built by one script from official, public online sources. Nothing 
 so anyone can rebuild it and verify it.
 
 > 💻 GitHub: https://github.com/Aqsa48/Mountain-Weather-and-Climate-Change
-> 📦 Kaggle: coming soon
+> 📦 Kaggle: [ClimateShift-75 (global)](https://www.kaggle.com/datasets/aqsaumar/climateshift-75-global-climate-change) · [ClimateShift-Alps](https://www.kaggle.com/datasets/aqsaumar/climateshift-alps-snow-weather-glaciers)
 
 ---
 

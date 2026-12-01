@@ -43,7 +43,7 @@ Put the Kaggle and GitHub links in the **first comment**, not the post (LinkedIn
 > #ClimateChange #DataScience #OpenData #Kaggle #Python #ClimateData #DataVisualization
 
 **First comment:**
-> 📦 Kaggle: <link>
+> 📦 Kaggle: https://www.kaggle.com/datasets/aqsaumar/climateshift-75-global-climate-change
 > 💻 GitHub (code + docs): <link>
 > 📓 Starter notebook "Is your city warming?": <link>
 > Sources: NOAA NCEI GHCN-Daily, NASA GISS GISTEMP v4, NOAA GML Mauna Loa CO₂, NOAA PSL ONI.

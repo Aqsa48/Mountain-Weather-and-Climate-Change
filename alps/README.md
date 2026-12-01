@@ -11,6 +11,8 @@ quality-controlled dataset:
 - **44 Swiss glaciers** with yearly mass balance from GLAMOS, 1,297 glacier-years
 - From the Mediterranean coast near Nice up to **Jungfraujoch (3,571 m), Sonnblick (3,109 m) and Zugspitze (2,956 m)**
 
+**Kaggle:** [ClimateShift-Alps](https://www.kaggle.com/datasets/aqsaumar/climateshift-alps-snow-weather-glaciers) · **GitHub:** [Mountain-Weather-and-Climate-Change](https://github.com/Aqsa48/Mountain-Weather-and-Climate-Change)
+
 Everything is built by one script from official online sources. Nothing is edited by hand.
 
 ---

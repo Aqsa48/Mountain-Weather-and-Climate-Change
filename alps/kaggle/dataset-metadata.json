@@ -1,7 +1,7 @@
 {
   "title": "ClimateShift-Alps: Snow, Weather & Glaciers",
   "subtitle": "219 Alpine stations 1950-2025: daily weather, 116 snow series, 44 glaciers",
-  "id": "YOUR_KAGGLE_USERNAME/climateshift-alps-snow-weather-glaciers",
+  "id": "aqsaumar/climateshift-alps-snow-weather-glaciers",
   "licenses": [{"name": "CC-BY-NC-4.0"}],
   "keywords": ["climate change", "weather", "earth and nature", "environment", "time series analysis", "europe"],
   "resources": [
