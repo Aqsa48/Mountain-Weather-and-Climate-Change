@@ -6,7 +6,7 @@ sources, cover image) for both ClimateShift datasets.
     kaggle datasets metadata --update -p kaggle/meta_alps   aqsaumar/climateshift-alps-snow-weather-glaciers
 
 Kaggle only accepts tags from its own list; every tag below was checked against it.
-`isPrivate` is kept True: switch to public on the Kaggle website when you are ready.
+Both datasets are public (isPrivate False).
 """
 import json
 import re
@@ -279,7 +279,7 @@ def main():
         data = [{"name": f.name.removesuffix(".gz"), "description": FILES[f.name.removesuffix(".gz")], "columns": describe(f)}
                 for f in sorted(e["upload"].iterdir()) if f.name.removesuffix(".gz") in FILES]
         meta = {"id": e["id"], "title": e["title"], "subtitle": e["subtitle"],
-                "description": e["intro"] + old, "isPrivate": True,
+                "description": e["intro"] + old, "isPrivate": False,
                 "licenses": [{"name": e["license"]}], "keywords": e["keywords"],
                 "expectedUpdateFrequency": "annually",
                 "userSpecifiedSources": "\n".join(e["sources"]),
