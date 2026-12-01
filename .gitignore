@@ -7,3 +7,4 @@ __pycache__/
 .DS_Store
 alps/data/raw/
 alps/output/daily_observations.csv.gz
+kaggle/kernel_*/*.ipynb
